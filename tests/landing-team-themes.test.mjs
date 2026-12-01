@@ -16,7 +16,7 @@ const luminance = (hex) => {
     .map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
   return rgb[0] * 0.2126 + rgb[1] * 0.7152 + rgb[2] * 0.0722;
 };
-test("the sixteen official palettes keep their exact colors and readable semantic tokens", () => {
+test("the registered team palettes keep their exact colors and readable semantic tokens", () => {
   const expected = [
     ["Denver Nuggets", "#080F21 #142443 #FEC524 #1D428A #6FBEFF"],
     ["New York Knicks", "#08172B #142B4B #F58426 #006BB6 #EAF3FF"],
@@ -29,6 +29,7 @@ test("the sixteen official palettes keep their exact colors and readable semanti
     ["Detroit Pistons", "#090F21 #192943 #C8102E #1D42BA #B8C8E3"],
     ["Dallas Mavericks", "#071525 #152C45 #2385D8 #00538C #C5D7E5"],
     ["Atlanta Hawks", "#1A0B10 #351821 #E03A3E #8F1D31 #F1C66D"],
+    ["Milwaukee Bucks", "#071B12 #123B2A #00471B #EEE1C6 #0077C0"],
     ["Philadelphia 76ers", "#081427 #152C4E #006BB6 #ED174C #E7F0FF"],
     ["Chicago Bulls", "#100B0F #26171E #CE1141 #7D172D #E9BAC4"],
     ["Toronto Raptors", "#0D0D12 #24242D #CE1141 #75304D #C7C9D1"],
@@ -67,6 +68,13 @@ test("the sixteen official palettes keep their exact colors and readable semanti
     teamPalettes["Houston Rockets"].primary,
   );
   assert.equal(getLandingTheme("San Antonio Spurs")["--team-text-on-primary"], "#101418");
+});
+test("Milwaukee Bucks aliases resolve the registered palette and semantic theme", () => {
+  for (const alias of ["MIL", " mil ", "milwaukee-bucks", "Milwaukee Bucks"]) {
+    assert.equal(resolveTeamName(alias), "Milwaukee Bucks");
+    assert.deepEqual(getTeamTheme(alias), teamPalettes["Milwaukee Bucks"]);
+    assert.deepEqual(getLandingTheme(alias), getLandingTheme("Milwaukee Bucks"));
+  }
 });
 test("landing colors use semantic tokens and synchronize transition duration", () => {
   const css = readFileSync("src/components/home/CinematicHome.css", "utf8");

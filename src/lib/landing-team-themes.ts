@@ -148,6 +148,7 @@ const teamAliases: Record<string, LandingTeam> = {
   det: "Detroit Pistons",
   dal: "Dallas Mavericks",
   atl: "Atlanta Hawks",
+  mil: "Milwaukee Bucks",
   phi: "Philadelphia 76ers",
   chi: "Chicago Bulls",
   tor: "Toronto Raptors",
