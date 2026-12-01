@@ -19,7 +19,14 @@ jobs:
         id: resolve
         shell: bash
         run: |
-          npm pkg set 'dependencies.@tanstack/react-start=1.170.0' 'dependencies.@tanstack/react-router=1.170.46' 'dependencies.@tanstack/router-plugin=1.170.0' 'overrides.seroval=^1.6.8' 'overrides.cross-spawn=^7.1.0'
+          # Query exact releases and peer requirements before selecting a compatible candidate.
+          npm view '@tanstack/react-start@>=1.168.60 <1.170.0' version peerDependencies dependencies --json > /tmp/start-releases.json
+          node --input-type=module -e 'import fs from "node:fs"; const a=JSON.parse(fs.readFileSync("/tmp/start-releases.json")); for(const v of (Array.isArray(a)?a:[a]))console.log("START_RELEASE "+JSON.stringify(v));'
+          npm pkg set 'dependencies.@tanstack/react-start=1.168.60' 'dependencies.@tanstack/react-router=1.170.46' 'dependencies.@tanstack/router-plugin=1.170.0' 'overrides.seroval=^1.6.8' 'overrides.cross-spawn=^7.1.0'
+          npm view @tanstack/react-start@1.168.60 peerDependencies dependencies --json
+          npm view @tanstack/router-plugin@1.170.0 peerDependencies --json
+          npm view cross-spawn@7.1.0 version --json
+          npm view seroval@1.6.8 version --json
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
           node --input-type=module -e 'import fs from "node:fs"; for(const f of ["package.json","package-lock.json"]){const b=fs.readFileSync(f).toString("base64"); for(let i=0;i<b.length;i+=4000)console.log("OZZY_CANDIDATE "+f+" "+(i/4000)+" "+b.slice(i,i+4000));}'
           node -e 'const p=require("./package-lock.json").packages; for(const [k,v] of Object.entries(p)) if(/node_modules\/(?:@tanstack\/[^/]+|seroval|cross-spawn|zod|xlsx)$/.test(k)) console.log("RESOLVED "+k+" "+v.version);'
