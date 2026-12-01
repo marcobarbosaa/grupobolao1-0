@@ -1,0 +1,44 @@
+name: Ozzy security diagnostic
+on:
+  push:
+    branches: [audit/ozzy-security-02-2]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Audit locked dependencies
+        shell: bash
+        run: |
+          mkdir -p /tmp/ozzy-audit
+          for scope in full production; do
+            args=()
+            if [ "$scope" = production ]; then args+=(--omit=dev); fi
+            code=0
+            npm audit --package-lock-only --json "${args[@]}" > "/tmp/ozzy-audit/$scope.json" || code=$?
+            echo "AUDIT_EXIT $scope $code"
+            node -e 'const a=require(process.argv[1]); if(!a.vulnerabilities || !a.metadata) { console.error(a.error || "Invalid audit response"); process.exit(1); } console.log("AUDIT_METADATA "+JSON.stringify(a.metadata)); for(const [name,v] of Object.entries(a.vulnerabilities)) console.log("AUDIT_ENTRY "+JSON.stringify({scope:process.argv[2],name,...v}));' "/tmp/ozzy-audit/$scope.json" "$scope"
+          done
+      - name: Outdated dependency inventory
+        shell: bash
+        run: |
+          code=0
+          npm outdated --package-lock-only --json > /tmp/ozzy-audit/outdated.json || code=$?
+          echo "OUTDATED_EXIT $code"
+          cat /tmp/ozzy-audit/outdated.json
+      - name: Verify unchanged tracked files
+        run: git diff --exit-code HEAD
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ozzy-security-audit
+          path: /tmp/ozzy-audit/*.json
+          retention-days: 7
