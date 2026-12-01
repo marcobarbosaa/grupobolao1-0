@@ -1,0 +1,3 @@
+# Temporada 15 — 2019–2020
+
+84 capturas originais: 39 de carreira, 40 de rodadas, 5 de Extras. SHA-256 calculado sobre os arquivos materializados. Foram transcritos 13 registros regulares, 12 agregados de playoffs e 25 registros por rodada (20 detalhados, 5 agregados reutilizados após confirmar eliminação na primeira rodada). Marco Barbosa: Utah Jazz, fora dos playoffs. Os números por rodada vêm de telas Per Game; não foram inferidos totais de produção. Jogos efetivos dos atletas podem divergir do número de partidas da série. Classificação completa e chave original, Dallas campeão por 4–1 sobre Detroit. Nenhum resultado individual de partida foi reconstruído.

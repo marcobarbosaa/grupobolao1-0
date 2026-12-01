@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "stat-s15-regular-jonas",
+    "kind": "phase",
+    "playerId": "jonas",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-0",
+      "src-s15-career-1",
+      "src-s15-career-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 58,
+        "gs": 58,
+        "minutes": 1950,
+        "points": 1407,
+        "rebounds": 657,
+        "assists": 188,
+        "steals": 45,
+        "blocks": 44,
+        "turnovers": 93,
+        "fgm": 472,
+        "fga": 937,
+        "threePm": 198,
+        "threePa": 427,
+        "ftm": 265,
+        "fta": 321,
+        "fouls": 125,
+        "doubleDoubles": 39,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33.6,
+        "ppg": 24.3,
+        "rpg": 11.3,
+        "apg": 3.2,
+        "spg": 0.8,
+        "bpg": 0.8,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 50.4,
+        "threePct": 46.4,
+        "ftPct": 82.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-jonas",
+    "kind": "phase",
+    "playerId": "jonas",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-0",
+      "src-s15-career-1",
+      "src-s15-career-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 12,
+        "gs": 12,
+        "minutes": 463,
+        "points": 360,
+        "rebounds": 152,
+        "assists": 53,
+        "steals": 12,
+        "blocks": 11,
+        "turnovers": 21,
+        "fgm": 122,
+        "fga": 221,
+        "threePm": 46,
+        "threePa": 100,
+        "ftm": 70,
+        "fta": 86,
+        "fouls": 36,
+        "doubleDoubles": 9,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 38.6,
+        "ppg": 30,
+        "rpg": 12.7,
+        "apg": 4.4,
+        "spg": 1,
+        "bpg": 0.9,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 55.2,
+        "threePct": 46,
+        "ftPct": 81.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-tailan",
+    "kind": "phase",
+    "playerId": "tailan",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-3",
+      "src-s15-career-4",
+      "src-s15-career-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 61,
+        "gs": 61,
+        "minutes": 1900,
+        "points": 1427,
+        "rebounds": 280,
+        "assists": 250,
+        "steals": 65,
+        "blocks": 36,
+        "turnovers": 137,
+        "fgm": 479,
+        "fga": 898,
+        "threePm": 132,
+        "threePa": 317,
+        "ftm": 337,
+        "fta": 371,
+        "fouls": 166,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.1,
+        "ppg": 23.4,
+        "rpg": 4.6,
+        "apg": 4.1,
+        "spg": 1.1,
+        "bpg": 0.6,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 53.3,
+        "threePct": 41.6,
+        "ftPct": 90.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-tailan",
+    "kind": "phase",
+    "playerId": "tailan",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-3",
+      "src-s15-career-4",
+      "src-s15-career-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 10,
+        "gs": 10,
+        "minutes": 302,
+        "points": 220,
+        "rebounds": 40,
+        "assists": 42,
+        "steals": 10,
+        "blocks": 6,
+        "turnovers": 19,
+        "fgm": 75,
+        "fga": 146,
+        "threePm": 28,
+        "threePa": 55,
+        "ftm": 42,
+        "fta": 46,
+        "fouls": 29,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 30.2,
+        "ppg": 22,
+        "rpg": 4,
+        "apg": 4.2,
+        "spg": 1,
+        "bpg": 0.6,
+        "topg": 1.9
+      },
+      "percentages": {
+        "fgPct": 51.4,
+        "threePct": 50.9,
+        "ftPct": 91.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-6",
+      "src-s15-career-7",
+      "src-s15-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 75,
+        "gs": 74,
+        "minutes": 2470,
+        "points": 1836,
+        "rebounds": 193,
+        "assists": 556,
+        "steals": 77,
+        "blocks": 1,
+        "turnovers": 191,
+        "fgm": 630,
+        "fga": 1329,
+        "threePm": 192,
+        "threePa": 455,
+        "ftm": 384,
+        "fta": 465,
+        "fouls": 210,
+        "doubleDoubles": 17,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 32.9,
+        "ppg": 24.5,
+        "rpg": 2.6,
+        "apg": 7.4,
+        "spg": 1,
+        "bpg": 0,
+        "topg": 2.5
+      },
+      "percentages": {
+        "fgPct": 47.4,
+        "threePct": 42.2,
+        "ftPct": 82.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-6",
+      "src-s15-career-7",
+      "src-s15-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 22,
+        "gs": 22,
+        "minutes": 759,
+        "points": 539,
+        "rebounds": 47,
+        "assists": 184,
+        "steals": 27,
+        "blocks": 1,
+        "turnovers": 61,
+        "fgm": 173,
+        "fga": 386,
+        "threePm": 54,
+        "threePa": 129,
+        "ftm": 139,
+        "fta": 170,
+        "fouls": 69,
+        "doubleDoubles": 4,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 34.5,
+        "ppg": 24.5,
+        "rpg": 2.1,
+        "apg": 8.4,
+        "spg": 1.2,
+        "bpg": 0,
+        "topg": 2.8
+      },
+      "percentages": {
+        "fgPct": 44.8,
+        "threePct": 41.9,
+        "ftPct": 81.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-9",
+      "src-s15-career-10",
+      "src-s15-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 59,
+        "gs": 59,
+        "minutes": 1843,
+        "points": 1478,
+        "rebounds": 455,
+        "assists": 230,
+        "steals": 79,
+        "blocks": 41,
+        "turnovers": 129,
+        "fgm": 489,
+        "fga": 975,
+        "threePm": 162,
+        "threePa": 433,
+        "ftm": 338,
+        "fta": 406,
+        "fouls": 157,
+        "doubleDoubles": 19,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.2,
+        "ppg": 25.1,
+        "rpg": 7.7,
+        "apg": 3.9,
+        "spg": 1.3,
+        "bpg": 0.7,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 50.2,
+        "threePct": 37.4,
+        "ftPct": 83.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-9",
+      "src-s15-career-10",
+      "src-s15-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 19,
+        "gs": 19,
+        "minutes": 670,
+        "points": 529,
+        "rebounds": 154,
+        "assists": 98,
+        "steals": 20,
+        "blocks": 17,
+        "turnovers": 57,
+        "fgm": 176,
+        "fga": 356,
+        "threePm": 67,
+        "threePa": 162,
+        "ftm": 110,
+        "fta": 126,
+        "fouls": 61,
+        "doubleDoubles": 6,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 35.3,
+        "ppg": 27.8,
+        "rpg": 8.1,
+        "apg": 5.2,
+        "spg": 1.1,
+        "bpg": 0.9,
+        "topg": 3
+      },
+      "percentages": {
+        "fgPct": 49.4,
+        "threePct": 41.4,
+        "ftPct": 87.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-12",
+      "src-s15-career-13",
+      "src-s15-career-14"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 3094,
+        "points": 2991,
+        "rebounds": 540,
+        "assists": 450,
+        "steals": 171,
+        "blocks": 5,
+        "turnovers": 261,
+        "fgm": 1096,
+        "fga": 1917,
+        "threePm": 178,
+        "threePa": 378,
+        "ftm": 621,
+        "fta": 692,
+        "fouls": 230,
+        "doubleDoubles": 13,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 37.7,
+        "ppg": 36.5,
+        "rpg": 6.6,
+        "apg": 5.5,
+        "spg": 2.1,
+        "bpg": 0.1,
+        "topg": 3.2
+      },
+      "percentages": {
+        "fgPct": 57.2,
+        "threePct": 47.1,
+        "ftPct": 89.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-12",
+      "src-s15-career-13",
+      "src-s15-career-14"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6,
+        "minutes": 229,
+        "points": 213,
+        "rebounds": 28,
+        "assists": 30,
+        "steals": 10,
+        "blocks": 0,
+        "turnovers": 14,
+        "fgm": 76,
+        "fga": 136,
+        "threePm": 6,
+        "threePa": 16,
+        "ftm": 55,
+        "fta": 64,
+        "fouls": 25,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 38.2,
+        "ppg": 35.5,
+        "rpg": 4.7,
+        "apg": 5,
+        "spg": 1.7,
+        "bpg": 0,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 55.9,
+        "threePct": 37.5,
+        "ftPct": 85.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "detroit-pistons",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-15",
+      "src-s15-career-16",
+      "src-s15-career-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 60,
+        "gs": 60,
+        "minutes": 1828,
+        "points": 1232,
+        "rebounds": 254,
+        "assists": 396,
+        "steals": 95,
+        "blocks": 18,
+        "turnovers": 148,
+        "fgm": 415,
+        "fga": 775,
+        "threePm": 152,
+        "threePa": 346,
+        "ftm": 250,
+        "fta": 273,
+        "fouls": 137,
+        "doubleDoubles": 6,
+        "tripleDoubles": 1
+      },
+      "averages": {
+        "mpg": 30.5,
+        "ppg": 20.5,
+        "rpg": 4.2,
+        "apg": 6.6,
+        "spg": 1.6,
+        "bpg": 0.3,
+        "topg": 2.5
+      },
+      "percentages": {
+        "fgPct": 53.5,
+        "threePct": 43.9,
+        "ftPct": 91.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "detroit-pistons",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-15",
+      "src-s15-career-16",
+      "src-s15-career-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 14,
+        "gs": 14,
+        "minutes": 441,
+        "points": 353,
+        "rebounds": 49,
+        "assists": 100,
+        "steals": 23,
+        "blocks": 3,
+        "turnovers": 25,
+        "fgm": 124,
+        "fga": 222,
+        "threePm": 36,
+        "threePa": 84,
+        "ftm": 69,
+        "fta": 77,
+        "fouls": 39,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.5,
+        "ppg": 25.2,
+        "rpg": 3.5,
+        "apg": 7.1,
+        "spg": 1.6,
+        "bpg": 0.2,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 55.9,
+        "threePct": 42.9,
+        "ftPct": 89.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-18",
+      "src-s15-career-19",
+      "src-s15-career-20"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2628,
+        "points": 2032,
+        "rebounds": 907,
+        "assists": 270,
+        "steals": 72,
+        "blocks": 98,
+        "turnovers": 172,
+        "fgm": 661,
+        "fga": 1187,
+        "threePm": 72,
+        "threePa": 168,
+        "ftm": 638,
+        "fta": 695,
+        "fouls": 225,
+        "doubleDoubles": 52,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 32,
+        "ppg": 24.8,
+        "rpg": 11.1,
+        "apg": 3.3,
+        "spg": 0.9,
+        "bpg": 1.2,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 55.7,
+        "threePct": 42.9,
+        "ftPct": 91.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-18",
+      "src-s15-career-19",
+      "src-s15-career-20"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6,
+        "minutes": 204,
+        "points": 145,
+        "rebounds": 65,
+        "assists": 22,
+        "steals": 3,
+        "blocks": 7,
+        "turnovers": 5,
+        "fgm": 50,
+        "fga": 85,
+        "threePm": 0,
+        "threePa": 4,
+        "ftm": 45,
+        "fta": 48,
+        "fouls": 19,
+        "doubleDoubles": 4,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 34,
+        "ppg": 24.2,
+        "rpg": 10.8,
+        "apg": 3.7,
+        "spg": 0.5,
+        "bpg": 1.2,
+        "topg": 0.8
+      },
+      "percentages": {
+        "fgPct": 58.8,
+        "threePct": 0,
+        "ftPct": 93.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-21",
+      "src-s15-career-22",
+      "src-s15-career-23"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 79,
+        "gs": 79,
+        "minutes": 2355,
+        "points": 1627,
+        "rebounds": 436,
+        "assists": 243,
+        "steals": 93,
+        "blocks": 50,
+        "turnovers": 146,
+        "fgm": 540,
+        "fga": 1055,
+        "threePm": 147,
+        "threePa": 337,
+        "ftm": 400,
+        "fta": 491,
+        "fouls": 156,
+        "doubleDoubles": 4,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.8,
+        "ppg": 20.6,
+        "rpg": 5.5,
+        "apg": 3.1,
+        "spg": 1.2,
+        "bpg": 0.6,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 51.2,
+        "threePct": 43.6,
+        "ftPct": 81.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-21",
+      "src-s15-career-22",
+      "src-s15-career-23"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 131,
+        "points": 79,
+        "rebounds": 19,
+        "assists": 11,
+        "steals": 3,
+        "blocks": 4,
+        "turnovers": 11,
+        "fgm": 26,
+        "fga": 54,
+        "threePm": 5,
+        "threePa": 11,
+        "ftm": 22,
+        "fta": 27,
+        "fouls": 13,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 26.2,
+        "ppg": 15.8,
+        "rpg": 3.8,
+        "apg": 2.2,
+        "spg": 0.6,
+        "bpg": 0.8,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 48.1,
+        "threePct": 45.5,
+        "ftPct": 81.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "phoenix-suns",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-24",
+      "src-s15-career-25",
+      "src-s15-career-26"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2599,
+        "points": 1899,
+        "rebounds": 1058,
+        "assists": 200,
+        "steals": 62,
+        "blocks": 116,
+        "turnovers": 136,
+        "fgm": 691,
+        "fga": 1251,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 517,
+        "fta": 690,
+        "fouls": 240,
+        "doubleDoubles": 60,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.7,
+        "ppg": 23.2,
+        "rpg": 12.9,
+        "apg": 2.4,
+        "spg": 0.8,
+        "bpg": 1.4,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 55.2,
+        "threePct": 0,
+        "ftPct": 74.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "phoenix-suns",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-24",
+      "src-s15-career-25",
+      "src-s15-career-26"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 18,
+        "gs": 18,
+        "minutes": 603,
+        "points": 414,
+        "rebounds": 222,
+        "assists": 50,
+        "steals": 10,
+        "blocks": 27,
+        "turnovers": 27,
+        "fgm": 150,
+        "fga": 287,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 114,
+        "fta": 153,
+        "fouls": 52,
+        "doubleDoubles": 14,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33.5,
+        "ppg": 23,
+        "rpg": 12.3,
+        "apg": 2.8,
+        "spg": 0.6,
+        "bpg": 1.5,
+        "topg": 1.5
+      },
+      "percentages": {
+        "fgPct": 52.3,
+        "threePct": 0,
+        "ftPct": 74.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-27",
+      "src-s15-career-28",
+      "src-s15-career-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 68,
+        "gs": 68,
+        "minutes": 1945,
+        "points": 1267,
+        "rebounds": 320,
+        "assists": 323,
+        "steals": 90,
+        "blocks": 20,
+        "turnovers": 134,
+        "fgm": 441,
+        "fga": 909,
+        "threePm": 35,
+        "threePa": 97,
+        "ftm": 350,
+        "fta": 375,
+        "fouls": 127,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.6,
+        "ppg": 18.6,
+        "rpg": 4.7,
+        "apg": 4.7,
+        "spg": 1.3,
+        "bpg": 0.3,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 48.5,
+        "threePct": 36.1,
+        "ftPct": 93.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-27",
+      "src-s15-career-28",
+      "src-s15-career-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 11,
+        "gs": 11,
+        "minutes": 342,
+        "points": 254,
+        "rebounds": 53,
+        "assists": 58,
+        "steals": 17,
+        "blocks": 5,
+        "turnovers": 24,
+        "fgm": 96,
+        "fga": 180,
+        "threePm": 5,
+        "threePa": 14,
+        "ftm": 57,
+        "fta": 61,
+        "fouls": 28,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.1,
+        "ppg": 23.1,
+        "rpg": 4.8,
+        "apg": 5.3,
+        "spg": 1.5,
+        "bpg": 0.5,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 53.3,
+        "threePct": 35.7,
+        "ftPct": 93.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-30",
+      "src-s15-career-31",
+      "src-s15-career-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 65,
+        "gs": 65,
+        "minutes": 2013,
+        "points": 1446,
+        "rebounds": 699,
+        "assists": 162,
+        "steals": 58,
+        "blocks": 82,
+        "turnovers": 116,
+        "fgm": 541,
+        "fga": 959,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 364,
+        "fta": 465,
+        "fouls": 152,
+        "doubleDoubles": 43,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31,
+        "ppg": 22.2,
+        "rpg": 10.8,
+        "apg": 2.5,
+        "spg": 0.9,
+        "bpg": 1.3,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 56.4,
+        "threePct": 0,
+        "ftPct": 78.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-30",
+      "src-s15-career-31",
+      "src-s15-career-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 165,
+        "points": 104,
+        "rebounds": 59,
+        "assists": 14,
+        "steals": 3,
+        "blocks": 9,
+        "turnovers": 9,
+        "fgm": 37,
+        "fga": 79,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 30,
+        "fta": 42,
+        "fouls": 18,
+        "doubleDoubles": 4,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33,
+        "ppg": 20.8,
+        "rpg": 11.8,
+        "apg": 2.8,
+        "spg": 0.6,
+        "bpg": 1.8,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 46.8,
+        "threePct": 0,
+        "ftPct": 71.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-33",
+      "src-s15-career-34",
+      "src-s15-career-35"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2444,
+        "points": 1781,
+        "rebounds": 911,
+        "assists": 188,
+        "steals": 84,
+        "blocks": 181,
+        "turnovers": 159,
+        "fgm": 657,
+        "fga": 1212,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 467,
+        "fta": 570,
+        "fouls": 231,
+        "doubleDoubles": 52,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.8,
+        "ppg": 21.7,
+        "rpg": 11.1,
+        "apg": 2.3,
+        "spg": 1,
+        "bpg": 2.2,
+        "topg": 1.9
+      },
+      "percentages": {
+        "fgPct": 54.2,
+        "threePct": 0,
+        "ftPct": 81.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-playoffs-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-015",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-33",
+      "src-s15-career-34",
+      "src-s15-career-35"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 163,
+        "points": 116,
+        "rebounds": 77,
+        "assists": 11,
+        "steals": 6,
+        "blocks": 16,
+        "turnovers": 8,
+        "fgm": 49,
+        "fga": 97,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 18,
+        "fta": 28,
+        "fouls": 14,
+        "doubleDoubles": 5,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 32.6,
+        "ppg": 23.2,
+        "rpg": 15.4,
+        "apg": 2.2,
+        "spg": 1.2,
+        "bpg": 3.2,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 50.5,
+        "threePct": 0,
+        "ftPct": 64.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s15-regular-marco-barbosa",
+    "kind": "phase",
+    "playerId": "marco-barbosa",
+    "seasonId": "season-015",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "utah-jazz",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s15-career-36",
+      "src-s15-career-37",
+      "src-s15-career-38"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 51,
+        "gs": 51,
+        "minutes": 1657,
+        "points": 1350,
+        "rebounds": 328,
+        "assists": 160,
+        "steals": 77,
+        "blocks": 34,
+        "turnovers": 119,
+        "fgm": 462,
+        "fga": 891,
+        "threePm": 138,
+        "threePa": 296,
+        "ftm": 288,
+        "fta": 344,
+        "fouls": 119,
+        "doubleDoubles": 5,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 32.5,
+        "ppg": 26.5,
+        "rpg": 6.4,
+        "apg": 3.1,
+        "spg": 1.5,
+        "bpg": 0.7,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 51.9,
+        "threePct": 46.6,
+        "ftPct": 83.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  }
+]
