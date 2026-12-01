@@ -207,7 +207,7 @@ test("season-009 reconstructs standings directly from its audited extras snapsho
 
   assert.equal(result.reconstruction.seasonId, "season-009");
   assert.match(season.target.label, /2013.*Temporada 09/);
-  assert.equal(season.sourcePaths.some((path) => path.endsWith("season-009\\extras.json")), true);
+  assert.equal(season.sourcePaths.some((path) => path.replaceAll("\\", "/").endsWith("season-009/extras.json")), true);
   assert.equal(result.report.valid, true, result.report.errors.join("\n"));
   assert.deepEqual(result.report.totals, { teams: 30, games: 1230, wins: 1230, losses: 1230 });
   assert.equal(result.report.scoring.totalPointsFor, result.report.scoring.totalPointsAgainst);
@@ -233,7 +233,7 @@ test("season-010 reconstructs standings directly from its audited extras snapsho
 
   assert.equal(result.reconstruction.seasonId, "season-010");
   assert.match(season.target.label, /2014.*Temporada 10/);
-  assert.equal(season.sourcePaths.some((path) => path.endsWith("season-010\\extras.json")), true);
+  assert.equal(season.sourcePaths.some((path) => path.replaceAll("\\", "/").endsWith("season-010/extras.json")), true);
   assert.equal(result.report.valid, true, result.report.errors.join("\n"));
   assert.deepEqual(result.report.totals, { teams: 30, games: 1230, wins: 1230, losses: 1230 });
   assert.equal(result.report.scoring.totalPointsFor, result.report.scoring.totalPointsAgainst);
@@ -282,7 +282,7 @@ test("season-012 reconstructs standings directly from its audited extras snapsho
 
   assert.equal(result.reconstruction.seasonId, "season-012");
   assert.match(season.target.label, /2016.*Temporada 12/);
-  assert.equal(season.sourcePaths.some((path) => path.endsWith("season-012\\extras.json")), true);
+  assert.equal(season.sourcePaths.some((path) => path.replaceAll("\\", "/").endsWith("season-012/extras.json")), true);
   assert.equal(result.report.valid, true, result.report.errors.join("\n"));
   assert.deepEqual(result.report.totals, { teams: 30, games: 1230, wins: 1230, losses: 1230 });
   assert.equal(result.report.scoring.totalPointsFor, result.report.scoring.totalPointsAgainst);

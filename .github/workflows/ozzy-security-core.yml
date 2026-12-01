@@ -15,6 +15,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Baseline diagnostics
+        run: |
+          npm ci --no-audit --no-fund
+          npm ls --all > /tmp/baseline-tree.txt 2>&1 || { echo BASELINE_TREE_FAILED; tail -10 /tmp/baseline-tree.txt; }
+          npm run liga-viva:test || echo BASELINE_LIGA_TEST_FAILED
+          npm run liga-viva:validate || echo BASELINE_LIGA_VALIDATE_FAILED
+          npx tsc --noEmit || echo BASELINE_TYPECHECK_FAILED
       - name: Resolve coordinated candidate
         id: resolve
         shell: bash
@@ -22,9 +29,9 @@ jobs:
           # Query exact releases and peer requirements before selecting a compatible candidate.
           npm view '@tanstack/react-start@>=1.168.60 <1.170.0' version peerDependencies dependencies --json > /tmp/start-releases.json
           node --input-type=module -e 'import fs from "node:fs"; const a=JSON.parse(fs.readFileSync("/tmp/start-releases.json")); for(const v of (Array.isArray(a)?a:[a]))console.log("START_RELEASE "+JSON.stringify(v));'
-          npm pkg set 'dependencies.@tanstack/react-start=1.168.60' 'dependencies.@tanstack/react-router=1.170.46' 'dependencies.@tanstack/router-plugin=1.170.0' 'overrides.seroval=^1.6.8' 'overrides.cross-spawn=^7.1.0'
+          npm pkg set 'dependencies.@tanstack/react-start=1.168.60' 'dependencies.@tanstack/react-router=1.170.41' 'dependencies.@tanstack/router-plugin=1.168.42' 'overrides.seroval=^1.6.8' 'overrides.cross-spawn=^7.1.0'
           npm view @tanstack/react-start@1.168.60 peerDependencies dependencies --json
-          npm view @tanstack/router-plugin@1.170.0 peerDependencies --json
+          npm view @tanstack/router-plugin@1.168.42 peerDependencies --json
           npm view cross-spawn@7.1.0 version --json
           npm view seroval@1.6.8 version --json
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
