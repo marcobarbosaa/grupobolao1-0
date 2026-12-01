@@ -1,0 +1,86 @@
+name: Ozzy critical dependency validation
+on:
+  push:
+    branches: [fix/ozzy-security-core-02-3]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Resolve coordinated candidate
+        id: resolve
+        shell: bash
+        run: |
+          npm pkg set 'dependencies.@tanstack/react-start=1.170.0' 'dependencies.@tanstack/react-router=1.170.46' 'dependencies.@tanstack/router-plugin=1.170.0' 'overrides.seroval=^1.6.8' 'overrides.cross-spawn=^7.1.0'
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          node --input-type=module -e 'import fs from "node:fs"; for(const f of ["package.json","package-lock.json"]){const b=fs.readFileSync(f).toString("base64"); for(let i=0;i<b.length;i+=4000)console.log("OZZY_CANDIDATE "+f+" "+(i/4000)+" "+b.slice(i,i+4000));}'
+          node -e 'const p=require("./package-lock.json").packages; for(const [k,v] of Object.entries(p)) if(/node_modules\/(?:@tanstack\/[^/]+|seroval|cross-spawn|zod|xlsx)$/.test(k)) console.log("RESOLVED "+k+" "+v.version);'
+      - name: Security audit candidate
+        if: steps.resolve.outcome == 'success'
+        run: |
+          mkdir -p /tmp/ozzy-core
+          for scope in full production; do
+            args=()
+            if [ "$scope" = production ]; then args+=(--omit=dev); fi
+            code=0
+            npm audit --package-lock-only --json "${args[@]}" > "/tmp/ozzy-core/$scope.json" || code=$?
+            echo "AUDIT_EXIT $scope $code"
+            node -e 'const a=require(process.argv[1]); if(!a.metadata||!a.vulnerabilities)process.exit(1); console.log("AUDIT_METADATA "+process.argv[2]+" "+JSON.stringify(a.metadata)); for(const [name,v] of Object.entries(a.vulnerabilities)) console.log("AUDIT_ENTRY "+JSON.stringify({scope:process.argv[2],name,...v}));' "/tmp/ozzy-core/$scope.json" "$scope"
+          done
+      - name: Install candidate
+        id: install
+        if: always() && steps.resolve.outcome == 'success'
+        run: npm ci --no-audit --no-fund
+      - name: Verify dependency tree
+        if: always() && steps.install.outcome == 'success'
+        run: npm ls --all
+      - name: Lint statistics
+        if: always() && steps.install.outcome == 'success'
+        run: npx eslint src/lib/statistics scripts/statistics tests/statistics
+      - name: Statistical typecheck
+        if: always() && steps.install.outcome == 'success'
+        run: npm run stats:typecheck
+      - name: Historical manifest
+        if: always() && steps.install.outcome == 'success'
+        run: npm run stats:validate
+      - name: Statistical tests
+        if: always() && steps.install.outcome == 'success'
+        run: npm run stats:test
+      - name: General tests
+        if: always() && steps.install.outcome == 'success'
+        run: node --test tests/*.test.mjs
+      - name: Liga Viva tests
+        if: always() && steps.install.outcome == 'success'
+        run: npm run liga-viva:test
+      - name: Liga Viva validation
+        if: always() && steps.install.outcome == 'success'
+        run: npm run liga-viva:validate
+      - name: Frontend typecheck
+        if: always() && steps.install.outcome == 'success'
+        run: npx tsc --noEmit
+      - name: Production build
+        if: always() && steps.install.outcome == 'success'
+        run: npm run build
+      - name: Protect source and historical files
+        if: always()
+        run: git diff --exit-code HEAD -- . ':(exclude)package.json' ':(exclude)package-lock.json'
+      - name: Critical vulnerability gate
+        if: always() && steps.resolve.outcome == 'success'
+        run: node -e 'for(const s of ["full","production"]){const a=require("/tmp/ozzy-core/"+s+".json"); if(a.metadata.vulnerabilities.critical!==0)process.exitCode=1;}'
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.resolve.outcome == 'success'
+        with:
+          name: ozzy-core-candidate
+          path: |
+            package.json
+            package-lock.json
+            /tmp/ozzy-core/*.json
+          retention-days: 7
