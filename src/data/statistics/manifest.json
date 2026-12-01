@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-01T13:52:00Z",
+  "generatedAt": "2026-12-01T23:16:03Z",
   "seasons": [
     "season-001/seasons.json",
     "season-002/seasons.json",
@@ -14,7 +14,8 @@
     "season-010/seasons.json",
     "season-011/seasons.json",
     "season-012/seasons.json",
-    "season-013/seasons.json"
+    "season-013/seasons.json",
+    "season-014/seasons.json"
   ],
   "statistics": [
     "season-001/statistics.json",
@@ -42,7 +43,9 @@
     "season-012/statistics.json",
     "season-012/statistics-rounds.json",
     "season-013/statistics.json",
-    "season-013/statistics-rounds.json"
+    "season-013/statistics-rounds.json",
+    "season-014/statistics.json",
+    "season-014/statistics-rounds.json"
   ],
   "games": [],
   "awards": [],
@@ -68,7 +71,8 @@
     "season-010/teamHistory.json",
     "season-011/teamHistory.json",
     "season-012/teamHistory.json",
-    "season-013/teamHistory.json"
+    "season-013/teamHistory.json",
+    "season-014/teamHistory.json"
   ],
   "sources": [
     "season-001/sources.json",
@@ -98,7 +102,8 @@
     "season-012/sources-extras.json",
     "season-012/sources-rounds.json",
     "season-013/sources.json",
-    "season-013/sources-rounds.json"
+    "season-013/sources-rounds.json",
+    "season-014/sources.json"
   ],
   "batches": [
     "season-001/batches.json",
@@ -129,7 +134,8 @@
     "season-012/batches-extras.json",
     "season-012/batches-rounds.json",
     "season-013/batches.json",
-    "season-013/batches-rounds.json"
+    "season-013/batches-rounds.json",
+    "season-014/batches.json"
   ],
   "revisions": [
     "season-001/revisions.json",
@@ -160,13 +166,15 @@
     "season-012/revisions-extras.json",
     "season-012/revisions-rounds.json",
     "season-013/revisions.json",
-    "season-013/revisions-rounds.json"
+    "season-013/revisions-rounds.json",
+    "season-014/revisions.json"
   ],
   "extras": [
     "season-009/extras.json",
     "season-010/extras.json",
     "season-011/extras.json",
     "season-012/extras.json",
-    "season-013/extras.json"
+    "season-013/extras.json",
+    "season-014/extras.json"
   ]
 }
