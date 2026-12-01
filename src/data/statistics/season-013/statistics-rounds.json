@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "stat-s13-first-round-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-0",
+      "src-s13-complement-1"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 40,
+        "ppg": 26.4,
+        "rpg": 2.3,
+        "apg": 10.3,
+        "spg": 2,
+        "bpg": 0,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 49.2,
+        "threePct": 36.1,
+        "ftPct": 87.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-0",
+        "src-s13-complement-1"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 7
+    }
+  },
+  {
+    "id": "stat-s13-quarterfinals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-013",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-2",
+      "src-s13-complement-3"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 36.1,
+        "ppg": 20.6,
+        "rpg": 3,
+        "apg": 9.1,
+        "spg": 0.9,
+        "bpg": 0,
+        "topg": 2.7
+      },
+      "percentages": {
+        "fgPct": 44.4,
+        "threePct": 50,
+        "ftPct": 70.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-2",
+        "src-s13-complement-3"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 7
+    }
+  },
+  {
+    "id": "stat-s13-conference-finals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-013",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-4",
+      "src-s13-complement-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 38.1,
+        "ppg": 22.7,
+        "rpg": 1.9,
+        "apg": 9.7,
+        "spg": 1.4,
+        "bpg": 0,
+        "topg": 2.9
+      },
+      "percentages": {
+        "fgPct": 43.2,
+        "threePct": 35.7,
+        "ftPct": 87.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-4",
+        "src-s13-complement-5"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 7
+    }
+  },
+  {
+    "id": "stat-s13-nba-finals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-013",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-6",
+      "src-s13-complement-7"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4
+      },
+      "averages": {
+        "mpg": 33.3,
+        "ppg": 23.8,
+        "rpg": 2.8,
+        "apg": 6.5,
+        "spg": 1.3,
+        "bpg": 0,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 46.8,
+        "threePct": 64.3,
+        "ftPct": 77.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-6",
+        "src-s13-complement-7"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 4
+    }
+  },
+  {
+    "id": "stat-s13-first-round-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-8",
+      "src-s13-complement-9"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 3,
+        "gs": 3
+      },
+      "averages": {
+        "mpg": 28.3,
+        "ppg": 18.7,
+        "rpg": 6,
+        "apg": 1.7,
+        "spg": 2.7,
+        "bpg": 1,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 51.4,
+        "threePct": 40,
+        "ftPct": 87.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-8",
+        "src-s13-complement-9"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 3
+    }
+  },
+  {
+    "id": "stat-s13-first-round-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-10",
+      "src-s13-complement-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 35.1,
+        "ppg": 28.7,
+        "rpg": 6.4,
+        "apg": 8,
+        "spg": 2.7,
+        "bpg": 0.1,
+        "topg": 3.6
+      },
+      "percentages": {
+        "fgPct": 56.7,
+        "threePct": 36.4,
+        "ftPct": 83.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-10",
+        "src-s13-complement-11"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 7
+    }
+  },
+  {
+    "id": "stat-s13-quarterfinals-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-013",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-12",
+      "src-s13-complement-13"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 35.3,
+        "ppg": 30.3,
+        "rpg": 4,
+        "apg": 4.3,
+        "spg": 3.3,
+        "bpg": 0.1,
+        "topg": 4
+      },
+      "percentages": {
+        "fgPct": 53.7,
+        "threePct": 31,
+        "ftPct": 83.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-12",
+        "src-s13-complement-13"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 7
+    }
+  },
+  {
+    "id": "stat-s13-first-round-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "detroit-pistons",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-14",
+      "src-s13-complement-15"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 38.6,
+        "ppg": 26.7,
+        "rpg": 4.6,
+        "apg": 10.3,
+        "spg": 3,
+        "bpg": 0,
+        "topg": 3.4
+      },
+      "percentages": {
+        "fgPct": 51.3,
+        "threePct": 38.5,
+        "ftPct": 96.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-14",
+        "src-s13-complement-15"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 7
+    }
+  },
+  {
+    "id": "stat-s13-quarterfinals-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-013",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "detroit-pistons",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-16",
+      "src-s13-complement-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 37,
+        "ppg": 29.1,
+        "rpg": 4,
+        "apg": 7.9,
+        "spg": 2.4,
+        "bpg": 0.3,
+        "topg": 2.9
+      },
+      "percentages": {
+        "fgPct": 59.8,
+        "threePct": 47.2,
+        "ftPct": 92.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-16",
+        "src-s13-complement-17"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 7
+    }
+  },
+  {
+    "id": "stat-s13-conference-finals-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-013",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "detroit-pistons",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-18",
+      "src-s13-complement-19"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 38.8,
+        "ppg": 25,
+        "rpg": 4.2,
+        "apg": 11.3,
+        "spg": 2,
+        "bpg": 0,
+        "topg": 2.7
+      },
+      "percentages": {
+        "fgPct": 53.3,
+        "threePct": 38.1,
+        "ftPct": 84.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-18",
+        "src-s13-complement-19"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 6
+    }
+  },
+  {
+    "id": "stat-s13-nba-finals-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-013",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "detroit-pistons",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-20",
+      "src-s13-complement-21"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4
+      },
+      "averages": {
+        "mpg": 37.5,
+        "ppg": 28.3,
+        "rpg": 3.5,
+        "apg": 6.5,
+        "spg": 1.5,
+        "bpg": 0,
+        "topg": 3.5
+      },
+      "percentages": {
+        "fgPct": 50.7,
+        "threePct": 34.4,
+        "ftPct": 89.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-20",
+        "src-s13-complement-21"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 4
+    }
+  },
+  {
+    "id": "stat-s13-first-round-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-22",
+      "src-s13-complement-23"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 37.8,
+        "ppg": 28.2,
+        "rpg": 13.2,
+        "apg": 3.3,
+        "spg": 0.5,
+        "bpg": 2.7,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 55.9,
+        "threePct": 0,
+        "ftPct": 75
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-22",
+        "src-s13-complement-23"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 6
+    }
+  },
+  {
+    "id": "stat-s13-quarterfinals-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-013",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-24",
+      "src-s13-complement-25"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 40.2,
+        "ppg": 25.6,
+        "rpg": 13,
+        "apg": 4.4,
+        "spg": 1.6,
+        "bpg": 2.4,
+        "topg": 2.4
+      },
+      "percentages": {
+        "fgPct": 46,
+        "threePct": 0,
+        "ftPct": 76.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-24",
+        "src-s13-complement-25"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 5
+    }
+  },
+  {
+    "id": "stat-s13-first-round-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-26",
+      "src-s13-complement-27"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 32.3,
+        "ppg": 23.3,
+        "rpg": 5,
+        "apg": 5,
+        "spg": 0.5,
+        "bpg": 1,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 55.4,
+        "threePct": 30,
+        "ftPct": 92.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-26",
+        "src-s13-complement-27"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 6
+    }
+  },
+  {
+    "id": "stat-s13-quarterfinals-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-013",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-28",
+      "src-s13-complement-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 32.4,
+        "ppg": 23,
+        "rpg": 6,
+        "apg": 3.6,
+        "spg": 0.6,
+        "bpg": 0.2,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 53.8,
+        "threePct": 33.3,
+        "ftPct": 93.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-28",
+        "src-s13-complement-29"
+      ],
+      "note": "Capturas por rodada em modo Per Game; somente jogos, titularidades, médias e percentuais observados. Totais de produção não inferidos.",
+      "expectedGames": 5
+    }
+  },
+  {
+    "id": "stat-s13-first-round-jonas",
+    "kind": "phase",
+    "playerId": "jonas",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-jonas-career-1",
+      "src-s13-jonas-career-2",
+      "src-s13-jonas-career-3",
+      "src-s13-complement-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 176,
+        "points": 122,
+        "rebounds": 64,
+        "assists": 27,
+        "steals": 4,
+        "blocks": 3,
+        "turnovers": 6,
+        "fgm": 43,
+        "fga": 82,
+        "threePm": 19,
+        "threePa": 43,
+        "ftm": 17,
+        "fta": 23,
+        "fouls": 9,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 35.2,
+        "ppg": 24.4,
+        "rpg": 12.8,
+        "apg": 5.4,
+        "spg": 0.8,
+        "bpg": 0.6,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 52.4,
+        "threePct": 44.2,
+        "ftPct": 73.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-jonas-career-1",
+        "src-s13-jonas-career-2",
+        "src-s13-jonas-career-3",
+        "src-s13-complement-32"
+      ],
+      "note": "Consolidado de playoffs atribuído à única rodada disputada, confirmada pela chave e regra informada pelo administrador.",
+      "expectedGames": 5
+    }
+  },
+  {
+    "id": "stat-s13-first-round-tailan",
+    "kind": "phase",
+    "playerId": "tailan",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-tailan-career-1",
+      "src-s13-tailan-career-2",
+      "src-s13-tailan-career-3",
+      "src-s13-complement-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 3,
+        "gs": 3,
+        "minutes": 97,
+        "points": 57,
+        "rebounds": 18,
+        "assists": 1,
+        "steals": 6,
+        "blocks": 1,
+        "turnovers": 12,
+        "fgm": 20,
+        "fga": 44,
+        "threePm": 9,
+        "threePa": 24,
+        "ftm": 8,
+        "fta": 8,
+        "fouls": 8,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 32.3,
+        "ppg": 19,
+        "rpg": 6,
+        "apg": 3.7,
+        "spg": 2,
+        "bpg": 0.3,
+        "topg": 4
+      },
+      "percentages": {
+        "fgPct": 45.5,
+        "threePct": 37.5,
+        "ftPct": 100
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-tailan-career-1",
+        "src-s13-tailan-career-2",
+        "src-s13-tailan-career-3",
+        "src-s13-complement-32"
+      ],
+      "note": "Consolidado de playoffs atribuído à única rodada disputada, confirmada pela chave e regra informada pelo administrador.",
+      "expectedGames": 3
+    }
+  },
+  {
+    "id": "stat-s13-first-round-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-013",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "milwaukee-bucks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-nando-career-1",
+      "src-s13-nando-career-2",
+      "src-s13-nando-career-3",
+      "src-s13-complement-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6,
+        "minutes": 175,
+        "points": 96,
+        "rebounds": 62,
+        "assists": 23,
+        "steals": 6,
+        "blocks": 11,
+        "turnovers": 11,
+        "fgm": 35,
+        "fga": 82,
+        "threePm": 4,
+        "threePa": 13,
+        "ftm": 22,
+        "fta": 24,
+        "fouls": 20,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.2,
+        "ppg": 16,
+        "rpg": 10.3,
+        "apg": 3.8,
+        "spg": 1,
+        "bpg": 1.8,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 42.7,
+        "threePct": 30.8,
+        "ftPct": 91.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-nando-career-1",
+        "src-s13-nando-career-2",
+        "src-s13-nando-career-3",
+        "src-s13-complement-32"
+      ],
+      "note": "Consolidado de playoffs atribuído à única rodada disputada, confirmada pela chave e regra informada pelo administrador.",
+      "expectedGames": 6
+    }
+  },
+  {
+    "id": "stat-s13-playoffs-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-013",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s13-complement-30",
+      "src-s13-complement-31",
+      "src-s13-complement-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 0,
+        "gs": 0
+      }
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s13-complement-30",
+        "src-s13-complement-31",
+        "src-s13-complement-32"
+      ],
+      "note": "Equipe classificada, atleta lesionado (patela direita deslocada), zero jogos confirmado pela tela de playoffs.",
+      "expectedGames": 0
+    }
+  }
+]

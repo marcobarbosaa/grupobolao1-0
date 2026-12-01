@@ -1,0 +1,252 @@
+[
+  {
+    "id": "rev-stat-s13-first-round-dias-r1",
+    "recordId": "stat-s13-first-round-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-0",
+      "src-s13-complement-1"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-quarterfinals-dias-r1",
+    "recordId": "stat-s13-quarterfinals-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-2",
+      "src-s13-complement-3"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-conference-finals-dias-r1",
+    "recordId": "stat-s13-conference-finals-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-4",
+      "src-s13-complement-5"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-nba-finals-dias-r1",
+    "recordId": "stat-s13-nba-finals-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-6",
+      "src-s13-complement-7"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-guilherme-r1",
+    "recordId": "stat-s13-first-round-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-8",
+      "src-s13-complement-9"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-cristiano-ronaldo-r1",
+    "recordId": "stat-s13-first-round-cristiano-ronaldo",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-10",
+      "src-s13-complement-11"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-quarterfinals-cristiano-ronaldo-r1",
+    "recordId": "stat-s13-quarterfinals-cristiano-ronaldo",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-12",
+      "src-s13-complement-13"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-russo-r1",
+    "recordId": "stat-s13-first-round-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-14",
+      "src-s13-complement-15"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-quarterfinals-russo-r1",
+    "recordId": "stat-s13-quarterfinals-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-16",
+      "src-s13-complement-17"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-conference-finals-russo-r1",
+    "recordId": "stat-s13-conference-finals-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-18",
+      "src-s13-complement-19"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-nba-finals-russo-r1",
+    "recordId": "stat-s13-nba-finals-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-20",
+      "src-s13-complement-21"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-matheus-medeiros-r1",
+    "recordId": "stat-s13-first-round-matheus-medeiros",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-22",
+      "src-s13-complement-23"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-quarterfinals-matheus-medeiros-r1",
+    "recordId": "stat-s13-quarterfinals-matheus-medeiros",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-24",
+      "src-s13-complement-25"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-gam-mori-r1",
+    "recordId": "stat-s13-first-round-gam-mori",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-26",
+      "src-s13-complement-27"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-quarterfinals-gam-mori-r1",
+    "recordId": "stat-s13-quarterfinals-gam-mori",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-28",
+      "src-s13-complement-29"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-jonas-r1",
+    "recordId": "stat-s13-first-round-jonas",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-jonas-career-1",
+      "src-s13-jonas-career-2",
+      "src-s13-jonas-career-3",
+      "src-s13-complement-32"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-tailan-r1",
+    "recordId": "stat-s13-first-round-tailan",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-tailan-career-1",
+      "src-s13-tailan-career-2",
+      "src-s13-tailan-career-3",
+      "src-s13-complement-32"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-first-round-nando-r1",
+    "recordId": "stat-s13-first-round-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-nando-career-1",
+      "src-s13-nando-career-2",
+      "src-s13-nando-career-3",
+      "src-s13-complement-32"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-stat-s13-playoffs-fabio-carvalho-r1",
+    "recordId": "stat-s13-playoffs-fabio-carvalho",
+    "recordKind": "phase",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-30",
+      "src-s13-complement-31",
+      "src-s13-complement-32"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  },
+  {
+    "id": "rev-extras-s013-r1",
+    "recordId": "extras-s013",
+    "recordKind": "extras",
+    "revision": 1,
+    "batchId": "batch-s13-complement",
+    "sourceIds": [
+      "src-s13-complement-32",
+      "src-s13-complement-33",
+      "src-s13-complement-34",
+      "src-s13-complement-35",
+      "src-s13-complement-36"
+    ],
+    "createdAt": "2026-12-01T13:52:00Z"
+  }
+]
