@@ -23,14 +23,23 @@ test("all 13 permanent player IDs and names come from the existing registry", ()
     assert.equal(playerIdSchema.safeParse(id).success, false);
   assert.equal(identifierSchema.safeParse("team-001").success, true);
 });
-test("duplicate IDs and unknown players are rejected in a real dataset", () => {
+test("identical team snapshots are accepted", () => {
   const data = publishedDataset();
   assert.equal(validateDataset(data).success, true);
   data.teams.push({ ...data.teams[0] });
+  assert.equal(validateDataset(data).success, true);
+});
+test("conflicting team identities are rejected", () => {
+  const data = publishedDataset();
+  data.teams.push({ ...data.teams[0], name: "Conflicting team" });
+  const result = validateDataset(data);
+  assert.equal(result.success, false);
+  assert.ok(result.issues.some((issue) => issue.message.includes("Conflicting duplicate team ID")));
+});
+test("unknown players are rejected in a real dataset", () => {
+  const data = publishedDataset();
+  data.statistics[0].playerId = "unknown-player";
   assert.equal(validateDataset(data).success, false);
-  const unknown = publishedDataset();
-  unknown.statistics[0].playerId = "unknown-player";
-  assert.equal(validateDataset(unknown).success, false);
 });
 test("logical keys distinguish games and scopes without relying on names or dates", () => {
   assert.notEqual(
