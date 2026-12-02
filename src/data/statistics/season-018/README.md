@@ -1,0 +1,3 @@
+# Temporada 18 — 2022–2023
+
+94 capturas originais: 39 de carreira, 50 de rodadas e 5 de Extras. 13 registros regulares, 9 agregados de playoffs e 26 por rodada (25 transcritos de Per Game e Russo na primeira rodada com totais confirmados pela chave). Fábio Carvalho (Binho) transferido de Cleveland para San Antonio. Marco, Jonas, Tailan e Cristiano Ronaldo não disputaram playoffs. San Antonio campeão por 4–1 sobre Atlanta. Classificação regular preservada: Golden State foi 9º no Oeste e consta classificado para os playoffs. Play-in não reconstruído. SHA-256 calculado sobre as capturas materializadas. Nenhum total de produção inventado a partir das médias arredondadas de rodadas; campos sem suporte no schema não incluídos.
