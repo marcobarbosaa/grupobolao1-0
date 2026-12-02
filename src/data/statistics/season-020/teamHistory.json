@@ -1,0 +1,86 @@
+[
+  {
+    "id": "history-s20-jonas",
+    "playerId": "jonas",
+    "seasonId": "season-020",
+    "teamId": "new-york-knicks"
+  },
+  {
+    "id": "history-s20-tailan",
+    "playerId": "tailan",
+    "seasonId": "season-020",
+    "teamId": "new-york-knicks"
+  },
+  {
+    "id": "history-s20-cristiano-ronaldo",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-020",
+    "teamId": "denver-nuggets"
+  },
+  {
+    "id": "history-s20-russo",
+    "playerId": "russo",
+    "seasonId": "season-020",
+    "teamId": "toronto-raptors"
+  },
+  {
+    "id": "history-s20-nando",
+    "playerId": "nando",
+    "seasonId": "season-020",
+    "teamId": "houston-rockets"
+  },
+  {
+    "id": "history-s20-fabio-carvalho",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-020",
+    "teamId": "san-antonio-spurs"
+  },
+  {
+    "id": "history-s20-enzo",
+    "playerId": "enzo",
+    "seasonId": "season-020",
+    "teamId": "san-antonio-spurs"
+  },
+  {
+    "id": "history-s20-abel",
+    "playerId": "abel",
+    "seasonId": "season-020",
+    "teamId": "minnesota-timberwolves"
+  },
+  {
+    "id": "history-s20-dias-dal",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "teamId": "dallas-mavericks"
+  },
+  {
+    "id": "history-s20-dias",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "teamId": "portland-trail-blazers"
+  },
+  {
+    "id": "history-s20-matheus-medeiros-phi",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "teamId": "philadelphia-76ers"
+  },
+  {
+    "id": "history-s20-matheus-medeiros",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "teamId": "portland-trail-blazers"
+  },
+  {
+    "id": "history-s20-guilherme",
+    "playerId": "guilherme",
+    "seasonId": "season-020",
+    "teamId": "cleveland-cavaliers"
+  },
+  {
+    "id": "history-s20-gam-mori",
+    "playerId": "gam-mori",
+    "seasonId": "season-020",
+    "teamId": "atlanta-hawks"
+  }
+]

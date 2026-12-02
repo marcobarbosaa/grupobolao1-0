@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "stat-s20-first-round-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-020",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-0",
+      "src-s20-round-1"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 0
+      },
+      "averages": {
+        "mpg": 30.6,
+        "ppg": 18.4,
+        "rpg": 5,
+        "apg": 8,
+        "spg": 1,
+        "bpg": 0.4,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 62.5,
+        "threePct": 0,
+        "ftPct": 57.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-0",
+        "src-s20-round-1"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-quarterfinals-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-020",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-3",
+      "src-s20-round-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 2
+      },
+      "averages": {
+        "mpg": 30,
+        "ppg": 12.9,
+        "rpg": 6,
+        "apg": 7,
+        "spg": 0.7,
+        "bpg": 0.7,
+        "topg": 2.4
+      },
+      "percentages": {
+        "fgPct": 52,
+        "threePct": 0,
+        "ftPct": 52.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-3",
+        "src-s20-round-2"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-first-round-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-020",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-4",
+      "src-s20-round-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 3,
+        "gs": 2
+      },
+      "averages": {
+        "mpg": 24.7,
+        "ppg": 11.3,
+        "rpg": 6,
+        "apg": 0,
+        "spg": 0,
+        "bpg": 2.3,
+        "topg": 1.3
+      },
+      "percentages": {
+        "fgPct": 48,
+        "threePct": 0,
+        "ftPct": 71.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-4",
+        "src-s20-round-5"
+      ],
+      "expectedGames": 3,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-quarterfinals-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-020",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-7",
+      "src-s20-round-6"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 26,
+        "ppg": 11.3,
+        "rpg": 9,
+        "apg": 1,
+        "spg": 1,
+        "bpg": 2,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 46.1,
+        "threePct": 0,
+        "ftPct": 47.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-7",
+        "src-s20-round-6"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-conference-finals-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-020",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-8",
+      "src-s20-round-9"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 25.7,
+        "ppg": 17.4,
+        "rpg": 5.7,
+        "apg": 0.7,
+        "spg": 0.1,
+        "bpg": 1.4,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 62.8,
+        "threePct": 0,
+        "ftPct": 82.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-8",
+        "src-s20-round-9"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-first-round-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-13",
+      "src-s20-round-10"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 32.6,
+        "ppg": 19.7,
+        "rpg": 1.9,
+        "apg": 8.6,
+        "spg": 1.9,
+        "bpg": 0.1,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 51,
+        "threePct": 45.1,
+        "ftPct": 93.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-13",
+        "src-s20-round-10"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-first-round-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-12",
+      "src-s20-round-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 29,
+        "ppg": 15.9,
+        "rpg": 7.6,
+        "apg": 2.1,
+        "spg": 0.9,
+        "bpg": 1.1,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 52.2,
+        "threePct": 0,
+        "ftPct": 93.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-12",
+        "src-s20-round-11"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-quarterfinals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-14",
+      "src-s20-round-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 33.7,
+        "ppg": 19.3,
+        "rpg": 1.6,
+        "apg": 10.1,
+        "spg": 1.6,
+        "bpg": 0.1,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 44,
+        "threePct": 36.8,
+        "ftPct": 95.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-14",
+        "src-s20-round-17"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-quarterfinals-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-15",
+      "src-s20-round-16"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 26.9,
+        "ppg": 14.7,
+        "rpg": 7.9,
+        "apg": 2.7,
+        "spg": 1.4,
+        "bpg": 1.3,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 57.3,
+        "threePct": 0,
+        "ftPct": 94.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-15",
+        "src-s20-round-16"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-conference-finals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-21",
+      "src-s20-round-18"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 31.9,
+        "ppg": 19.3,
+        "rpg": 1.1,
+        "apg": 10.1,
+        "spg": 1,
+        "bpg": 0.4,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 46,
+        "threePct": 43.9,
+        "ftPct": 81.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-21",
+        "src-s20-round-18"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-conference-finals-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-20",
+      "src-s20-round-19"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 30.7,
+        "ppg": 20.3,
+        "rpg": 6.7,
+        "apg": 2.6,
+        "spg": 0.9,
+        "bpg": 1.7,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 59.8,
+        "threePct": 0,
+        "ftPct": 76.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-20",
+        "src-s20-round-19"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-nba-finals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-22",
+      "src-s20-round-25"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 32.7,
+        "ppg": 21.6,
+        "rpg": 2.1,
+        "apg": 9.7,
+        "spg": 1,
+        "bpg": 0.3,
+        "topg": 3.1
+      },
+      "percentages": {
+        "fgPct": 45.5,
+        "threePct": 46.6,
+        "ftPct": 88.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-22",
+        "src-s20-round-25"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-nba-finals-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-23",
+      "src-s20-round-24"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 30.3,
+        "ppg": 14.6,
+        "rpg": 5.6,
+        "apg": 3.3,
+        "spg": 0.1,
+        "bpg": 2.6,
+        "topg": 1.9
+      },
+      "percentages": {
+        "fgPct": 46.2,
+        "threePct": 0,
+        "ftPct": 87.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-23",
+        "src-s20-round-24"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-first-round-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-020",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-27",
+      "src-s20-round-26"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 31.2,
+        "ppg": 25.6,
+        "rpg": 6.4,
+        "apg": 6.8,
+        "spg": 3,
+        "bpg": 1.4,
+        "topg": 2.6
+      },
+      "percentages": {
+        "fgPct": 47.4,
+        "threePct": 50,
+        "ftPct": 89.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-27",
+        "src-s20-round-26"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-quarterfinals-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-020",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-28",
+      "src-s20-round-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 30.7,
+        "ppg": 24.5,
+        "rpg": 4.8,
+        "apg": 4.2,
+        "spg": 1.2,
+        "bpg": 1.2,
+        "topg": 1.5
+      },
+      "percentages": {
+        "fgPct": 55.1,
+        "threePct": 45,
+        "ftPct": 91.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-28",
+        "src-s20-round-29"
+      ],
+      "expectedGames": 6,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-conference-finals-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-020",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-31",
+      "src-s20-round-30"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 32.4,
+        "ppg": 20.8,
+        "rpg": 3.6,
+        "apg": 6,
+        "spg": 1,
+        "bpg": 1.6,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 48.2,
+        "threePct": 38.9,
+        "ftPct": 90.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-31",
+        "src-s20-round-30"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-first-round-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-020",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "atlanta-hawks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-32",
+      "src-s20-round-33"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 0
+      },
+      "averages": {
+        "mpg": 26.6,
+        "ppg": 13.4,
+        "rpg": 2.8,
+        "apg": 6.6,
+        "spg": 1,
+        "bpg": 0.4,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 50,
+        "threePct": 40,
+        "ftPct": 100
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-32",
+        "src-s20-round-33"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-quarterfinals-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-020",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "atlanta-hawks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-35",
+      "src-s20-round-34"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 0
+      },
+      "averages": {
+        "mpg": 28.6,
+        "ppg": 15.8,
+        "rpg": 4.6,
+        "apg": 6.6,
+        "spg": 1,
+        "bpg": 0.6,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 63,
+        "threePct": 44.4,
+        "ftPct": 100
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-35",
+        "src-s20-round-34"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-conference-finals-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-020",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "atlanta-hawks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-36",
+      "src-s20-round-37"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 0
+      },
+      "averages": {
+        "mpg": 28.4,
+        "ppg": 19,
+        "rpg": 2.8,
+        "apg": 6.4,
+        "spg": 1.4,
+        "bpg": 0.4,
+        "topg": 1
+      },
+      "percentages": {
+        "fgPct": 62.3,
+        "threePct": 55.6,
+        "ftPct": 96
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-36",
+        "src-s20-round-37"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-nba-finals-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-020",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "atlanta-hawks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-round-39",
+      "src-s20-round-38"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 1
+      },
+      "averages": {
+        "mpg": 31.6,
+        "ppg": 17.3,
+        "rpg": 4.9,
+        "apg": 8.3,
+        "spg": 1,
+        "bpg": 0.3,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 62.2,
+        "threePct": 50,
+        "ftPct": 89.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-round-39",
+        "src-s20-round-38"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s20-first-round-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-020",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "toronto-raptors",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-9",
+      "src-s20-career-10",
+      "src-s20-career-11",
+      "src-s20-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4,
+        "minutes": 127,
+        "points": 53,
+        "rebounds": 1,
+        "assists": 35,
+        "steals": 7,
+        "blocks": 0,
+        "turnovers": 9,
+        "fgm": 18,
+        "fga": 46,
+        "threePm": 7,
+        "threePa": 26,
+        "ftm": 10,
+        "fta": 14,
+        "fouls": 11,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.7,
+        "ppg": 13.2,
+        "rpg": 0.3,
+        "apg": 8.8,
+        "spg": 1.7,
+        "bpg": 0,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 39.1,
+        "threePct": 26.9,
+        "ftPct": 71.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s20-career-9",
+        "src-s20-career-10",
+        "src-s20-career-11",
+        "src-s20-extra-0"
+      ],
+      "expectedGames": 4,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  }
+]

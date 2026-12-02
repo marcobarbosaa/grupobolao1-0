@@ -1,0 +1,1216 @@
+[
+  {
+    "id": "stat-s20-regular-jonas",
+    "kind": "phase",
+    "playerId": "jonas",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-0",
+      "src-s20-career-1",
+      "src-s20-career-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 81,
+        "gs": 81,
+        "minutes": 2072,
+        "points": 1479,
+        "rebounds": 581,
+        "assists": 243,
+        "steals": 39,
+        "blocks": 46,
+        "turnovers": 115,
+        "fgm": 529,
+        "fga": 1079,
+        "threePm": 208,
+        "threePa": 484,
+        "ftm": 213,
+        "fta": 250,
+        "fouls": 162,
+        "doubleDoubles": 17,
+        "tripleDoubles": 1
+      },
+      "averages": {
+        "mpg": 25.6,
+        "ppg": 18.3,
+        "rpg": 7.2,
+        "apg": 3,
+        "spg": 0.5,
+        "bpg": 0.6,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 49,
+        "threePct": 43,
+        "ftPct": 85.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-tailan",
+    "kind": "phase",
+    "playerId": "tailan",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-3",
+      "src-s20-career-4",
+      "src-s20-career-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 60,
+        "gs": 60,
+        "minutes": 1613,
+        "points": 1061,
+        "rebounds": 202,
+        "assists": 235,
+        "steals": 58,
+        "blocks": 23,
+        "turnovers": 102,
+        "fgm": 337,
+        "fga": 800,
+        "threePm": 108,
+        "threePa": 308,
+        "ftm": 279,
+        "fta": 301,
+        "fouls": 135,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 26.9,
+        "ppg": 17.7,
+        "rpg": 3.4,
+        "apg": 3.9,
+        "spg": 1,
+        "bpg": 0.4,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 42.1,
+        "threePct": 35.1,
+        "ftPct": 92.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-6",
+      "src-s20-career-7",
+      "src-s20-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 71,
+        "gs": 2,
+        "minutes": 1996,
+        "points": 1188,
+        "rebounds": 533,
+        "assists": 427,
+        "steals": 70,
+        "blocks": 41,
+        "turnovers": 139,
+        "fgm": 498,
+        "fga": 860,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 192,
+        "fta": 300,
+        "fouls": 202,
+        "doubleDoubles": 19,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.1,
+        "ppg": 16.7,
+        "rpg": 7.5,
+        "apg": 6,
+        "spg": 1,
+        "bpg": 0.6,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 57.9,
+        "threePct": 0,
+        "ftPct": 64
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "toronto-raptors",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-9",
+      "src-s20-career-10",
+      "src-s20-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2366,
+        "points": 1577,
+        "rebounds": 21,
+        "assists": 578,
+        "steals": 79,
+        "blocks": 30,
+        "turnovers": 196,
+        "fgm": 572,
+        "fga": 1137,
+        "threePm": 183,
+        "threePa": 442,
+        "ftm": 250,
+        "fta": 304,
+        "fouls": 226,
+        "doubleDoubles": 11,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.9,
+        "ppg": 19.2,
+        "rpg": 0.3,
+        "apg": 7,
+        "spg": 1,
+        "bpg": 0.4,
+        "topg": 2.4
+      },
+      "percentages": {
+        "fgPct": 50.3,
+        "threePct": 41.4,
+        "ftPct": 82.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "houston-rockets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-12",
+      "src-s20-career-13",
+      "src-s20-career-14"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 75,
+        "gs": 75,
+        "minutes": 2050,
+        "points": 1213,
+        "rebounds": 651,
+        "assists": 194,
+        "steals": 67,
+        "blocks": 94,
+        "turnovers": 166,
+        "fgm": 498,
+        "fga": 998,
+        "threePm": 4,
+        "threePa": 15,
+        "ftm": 213,
+        "fta": 270,
+        "fouls": 213,
+        "doubleDoubles": 26,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 27.3,
+        "ppg": 16.2,
+        "rpg": 8.7,
+        "apg": 2.6,
+        "spg": 0.9,
+        "bpg": 1.3,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 49.9,
+        "threePct": 26.7,
+        "ftPct": 78.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-15",
+      "src-s20-career-16",
+      "src-s20-career-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 76,
+        "gs": 76,
+        "minutes": 2158,
+        "points": 1032,
+        "rebounds": 734,
+        "assists": 62,
+        "steals": 45,
+        "blocks": 105,
+        "turnovers": 132,
+        "fgm": 413,
+        "fga": 781,
+        "threePm": 41,
+        "threePa": 120,
+        "ftm": 165,
+        "fta": 212,
+        "fouls": 190,
+        "doubleDoubles": 33,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.4,
+        "ppg": 13.6,
+        "rpg": 9.7,
+        "apg": 0.8,
+        "spg": 0.6,
+        "bpg": 1.4,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 52.9,
+        "threePct": 34.2,
+        "ftPct": 77.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-18",
+      "src-s20-career-19",
+      "src-s20-career-20"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 70,
+        "gs": 70,
+        "minutes": 1970,
+        "points": 872,
+        "rebounds": 496,
+        "assists": 352,
+        "steals": 79,
+        "blocks": 73,
+        "turnovers": 129,
+        "fgm": 336,
+        "fga": 750,
+        "threePm": 9,
+        "threePa": 37,
+        "ftm": 191,
+        "fta": 252,
+        "fouls": 157,
+        "doubleDoubles": 13,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.1,
+        "ppg": 12.5,
+        "rpg": 7.1,
+        "apg": 5,
+        "spg": 1.1,
+        "bpg": 1,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 44.8,
+        "threePct": 24.3,
+        "ftPct": 75.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-21",
+      "src-s20-career-22",
+      "src-s20-career-23"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 71,
+        "gs": 69,
+        "minutes": 1957,
+        "points": 1146,
+        "rebounds": 582,
+        "assists": 86,
+        "steals": 50,
+        "blocks": 119,
+        "turnovers": 116,
+        "fgm": 487,
+        "fga": 856,
+        "threePm": 9,
+        "threePa": 14,
+        "ftm": 163,
+        "fta": 225,
+        "fouls": 199,
+        "doubleDoubles": 21,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 27.6,
+        "ppg": 16.1,
+        "rpg": 8.2,
+        "apg": 1.2,
+        "spg": 0.7,
+        "bpg": 1.7,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 56.9,
+        "threePct": 64.3,
+        "ftPct": 72.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "all-teams",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-24",
+      "src-s20-career-25",
+      "src-s20-career-26"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 54,
+        "gs": 54,
+        "minutes": 1613,
+        "points": 1170,
+        "rebounds": 76,
+        "assists": 484,
+        "steals": 67,
+        "blocks": 10,
+        "turnovers": 107,
+        "fgm": 386,
+        "fga": 789,
+        "threePm": 205,
+        "threePa": 465,
+        "ftm": 193,
+        "fta": 229,
+        "fouls": 105,
+        "doubleDoubles": 23,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.9,
+        "ppg": 21.7,
+        "rpg": 1.4,
+        "apg": 9,
+        "spg": 1.2,
+        "bpg": 0.2,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 48.9,
+        "threePct": 44.1,
+        "ftPct": 84.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "all-teams",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-27",
+      "src-s20-career-28",
+      "src-s20-career-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 78,
+        "gs": 78,
+        "minutes": 2055,
+        "points": 1184,
+        "rebounds": 596,
+        "assists": 206,
+        "steals": 71,
+        "blocks": 110,
+        "turnovers": 123,
+        "fgm": 495,
+        "fga": 941,
+        "threePm": 0,
+        "threePa": 8,
+        "ftm": 194,
+        "fta": 241,
+        "fouls": 190,
+        "doubleDoubles": 13,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 26.3,
+        "ppg": 15.2,
+        "rpg": 7.6,
+        "apg": 2.6,
+        "spg": 0.9,
+        "bpg": 1.4,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 52.6,
+        "threePct": 0,
+        "ftPct": 80.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-30",
+      "src-s20-career-31",
+      "src-s20-career-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 53,
+        "gs": 53,
+        "minutes": 1580,
+        "points": 1160,
+        "rebounds": 268,
+        "assists": 302,
+        "steals": 69,
+        "blocks": 54,
+        "turnovers": 99,
+        "fgm": 421,
+        "fga": 856,
+        "threePm": 138,
+        "threePa": 336,
+        "ftm": 180,
+        "fta": 202,
+        "fouls": 99,
+        "doubleDoubles": 3,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.8,
+        "ppg": 21.9,
+        "rpg": 5.1,
+        "apg": 5.7,
+        "spg": 1.3,
+        "bpg": 1,
+        "topg": 1.9
+      },
+      "percentages": {
+        "fgPct": 49.2,
+        "threePct": 41.1,
+        "ftPct": 89.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-regular-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-020",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "atlanta-hawks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-33",
+      "src-s20-career-34",
+      "src-s20-career-35"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 73,
+        "gs": 3,
+        "minutes": 1899,
+        "points": 1062,
+        "rebounds": 336,
+        "assists": 461,
+        "steals": 65,
+        "blocks": 41,
+        "turnovers": 118,
+        "fgm": 399,
+        "fga": 767,
+        "threePm": 43,
+        "threePa": 115,
+        "ftm": 221,
+        "fta": 251,
+        "fouls": 173,
+        "doubleDoubles": 5,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 26,
+        "ppg": 14.5,
+        "rpg": 4.6,
+        "apg": 6.3,
+        "spg": 0.9,
+        "bpg": 0.6,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 52,
+        "threePct": 37.4,
+        "ftPct": 88
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-playoffs-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-020",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-6",
+      "src-s20-career-7",
+      "src-s20-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 12,
+        "gs": 2,
+        "minutes": 363,
+        "points": 182,
+        "rebounds": 67,
+        "assists": 89,
+        "steals": 10,
+        "blocks": 7,
+        "turnovers": 26,
+        "fgm": 79,
+        "fga": 139,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 24,
+        "fta": 44,
+        "fouls": 41,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 30.2,
+        "ppg": 15.2,
+        "rpg": 5.6,
+        "apg": 7.4,
+        "spg": 0.8,
+        "bpg": 0.6,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 56.8,
+        "threePct": 0,
+        "ftPct": 54.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-playoffs-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-020",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "toronto-raptors",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-9",
+      "src-s20-career-10",
+      "src-s20-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4,
+        "minutes": 127,
+        "points": 53,
+        "rebounds": 1,
+        "assists": 35,
+        "steals": 7,
+        "blocks": 0,
+        "turnovers": 9,
+        "fgm": 18,
+        "fga": 46,
+        "threePm": 7,
+        "threePa": 26,
+        "ftm": 10,
+        "fta": 14,
+        "fouls": 11,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.7,
+        "ppg": 13.2,
+        "rpg": 0.3,
+        "apg": 8.8,
+        "spg": 1.7,
+        "bpg": 0,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 39.1,
+        "threePct": 26.9,
+        "ftPct": 71.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-playoffs-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-020",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-21",
+      "src-s20-career-22",
+      "src-s20-career-23"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 17,
+        "gs": 16,
+        "minutes": 436,
+        "points": 235,
+        "rebounds": 121,
+        "assists": 12,
+        "steals": 8,
+        "blocks": 31,
+        "turnovers": 30,
+        "fgm": 101,
+        "fga": 187,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 33,
+        "fta": 50,
+        "fouls": 44,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 25.6,
+        "ppg": 13.8,
+        "rpg": 7.1,
+        "apg": 0.7,
+        "spg": 0.5,
+        "bpg": 1.8,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 54,
+        "threePct": 0,
+        "ftPct": 66
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-playoffs-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-020",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-24",
+      "src-s20-career-25",
+      "src-s20-career-26"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 28,
+        "gs": 28,
+        "minutes": 916,
+        "points": 559,
+        "rebounds": 47,
+        "assists": 270,
+        "steals": 38,
+        "blocks": 7,
+        "turnovers": 59,
+        "fgm": 186,
+        "fga": 399,
+        "threePm": 100,
+        "threePa": 234,
+        "ftm": 87,
+        "fta": 97,
+        "fouls": 92,
+        "doubleDoubles": 13,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 32.7,
+        "ppg": 20,
+        "rpg": 1.7,
+        "apg": 9.6,
+        "spg": 1.4,
+        "bpg": 0.3,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 46.6,
+        "threePct": 42.7,
+        "ftPct": 89.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-playoffs-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-020",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-27",
+      "src-s20-career-28",
+      "src-s20-career-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 28,
+        "gs": 28,
+        "minutes": 818,
+        "points": 458,
+        "rebounds": 194,
+        "assists": 75,
+        "steals": 23,
+        "blocks": 47,
+        "turnovers": 54,
+        "fgm": 189,
+        "fga": 349,
+        "threePm": 0,
+        "threePa": 6,
+        "ftm": 80,
+        "fta": 92,
+        "fouls": 81,
+        "doubleDoubles": 4,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.2,
+        "ppg": 16.4,
+        "rpg": 6.9,
+        "apg": 2.7,
+        "spg": 0.8,
+        "bpg": 1.7,
+        "topg": 1.9
+      },
+      "percentages": {
+        "fgPct": 54.2,
+        "threePct": 0,
+        "ftPct": 87
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-playoffs-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-020",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-30",
+      "src-s20-career-31",
+      "src-s20-career-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 16,
+        "gs": 16,
+        "minutes": 502,
+        "points": 379,
+        "rebounds": 79,
+        "assists": 89,
+        "steals": 27,
+        "blocks": 22,
+        "turnovers": 33,
+        "fgm": 134,
+        "fga": 267,
+        "threePm": 53,
+        "threePa": 118,
+        "ftm": 58,
+        "fta": 64,
+        "fouls": 32,
+        "doubleDoubles": 1,
+        "tripleDoubles": 1
+      },
+      "averages": {
+        "mpg": 31.4,
+        "ppg": 23.7,
+        "rpg": 4.9,
+        "apg": 5.6,
+        "spg": 1.7,
+        "bpg": 1.4,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 50.2,
+        "threePct": 44.9,
+        "ftPct": 90.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s20-playoffs-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-020",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "atlanta-hawks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s20-career-33",
+      "src-s20-career-34",
+      "src-s20-career-35"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 22,
+        "gs": 1,
+        "minutes": 639,
+        "points": 362,
+        "rebounds": 85,
+        "assists": 156,
+        "steals": 24,
+        "blocks": 9,
+        "turnovers": 30,
+        "fgm": 138,
+        "fga": 231,
+        "threePm": 15,
+        "threePa": 31,
+        "ftm": 71,
+        "fta": 75,
+        "fouls": 67,
+        "doubleDoubles": 5,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29,
+        "ppg": 16.5,
+        "rpg": 3.9,
+        "apg": 7.1,
+        "spg": 1.1,
+        "bpg": 0.4,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 59.7,
+        "threePct": 48.4,
+        "ftPct": 94.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  }
+]
