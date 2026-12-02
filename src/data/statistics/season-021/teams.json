@@ -1,0 +1,16 @@
+[
+  {
+    "id": "boston-celtics",
+    "name": "Boston Celtics",
+    "abbreviation": "BOS",
+    "sport": "basquete",
+    "status": "active"
+  },
+  {
+    "id": "los-angeles-lakers",
+    "name": "Los Angeles Lakers",
+    "abbreviation": "LAL",
+    "sport": "basquete",
+    "status": "active"
+  }
+]

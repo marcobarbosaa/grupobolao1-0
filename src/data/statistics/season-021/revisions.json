@@ -1,0 +1,327 @@
+[
+  {
+    "id": "rev-stat-s21-regular-russo-r1",
+    "recordId": "stat-s21-regular-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-0",
+      "src-s21-career-1",
+      "src-s21-career-2"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-regular-enzo-r1",
+    "recordId": "stat-s21-regular-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-3",
+      "src-s21-career-4",
+      "src-s21-career-5"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-regular-dias-r1",
+    "recordId": "stat-s21-regular-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-6",
+      "src-s21-career-7",
+      "src-s21-career-8"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-regular-matheus-medeiros-r1",
+    "recordId": "stat-s21-regular-matheus-medeiros",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-9",
+      "src-s21-career-10",
+      "src-s21-career-11"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-regular-guilherme-r1",
+    "recordId": "stat-s21-regular-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-12",
+      "src-s21-career-13",
+      "src-s21-career-14"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-regular-abel-r1",
+    "recordId": "stat-s21-regular-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-15",
+      "src-s21-career-16",
+      "src-s21-career-17"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-regular-nando-r1",
+    "recordId": "stat-s21-regular-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-18",
+      "src-s21-career-19",
+      "src-s21-career-20"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-playoffs-russo-r1",
+    "recordId": "stat-s21-playoffs-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-0",
+      "src-s21-career-1",
+      "src-s21-career-2"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-playoffs-enzo-r1",
+    "recordId": "stat-s21-playoffs-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-3",
+      "src-s21-career-4",
+      "src-s21-career-5"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-playoffs-dias-r1",
+    "recordId": "stat-s21-playoffs-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-6",
+      "src-s21-career-7",
+      "src-s21-career-8"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-playoffs-matheus-medeiros-r1",
+    "recordId": "stat-s21-playoffs-matheus-medeiros",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-9",
+      "src-s21-career-10",
+      "src-s21-career-11"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-playoffs-guilherme-r1",
+    "recordId": "stat-s21-playoffs-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-12",
+      "src-s21-career-13",
+      "src-s21-career-14"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-playoffs-abel-r1",
+    "recordId": "stat-s21-playoffs-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-15",
+      "src-s21-career-16",
+      "src-s21-career-17"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-playoffs-nando-r1",
+    "recordId": "stat-s21-playoffs-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-18",
+      "src-s21-career-19",
+      "src-s21-career-20"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-first-round-nando-r1",
+    "recordId": "stat-s21-first-round-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-0",
+      "src-s21-round-1"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-quarterfinals-nando-r1",
+    "recordId": "stat-s21-quarterfinals-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-3",
+      "src-s21-round-2"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-first-round-guilherme-r1",
+    "recordId": "stat-s21-first-round-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-4",
+      "src-s21-round-5"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-quarterfinals-guilherme-r1",
+    "recordId": "stat-s21-quarterfinals-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-7",
+      "src-s21-round-6"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-first-round-abel-r1",
+    "recordId": "stat-s21-first-round-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-8",
+      "src-s21-round-9"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-quarterfinals-abel-r1",
+    "recordId": "stat-s21-quarterfinals-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-11",
+      "src-s21-round-10"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-first-round-russo-r1",
+    "recordId": "stat-s21-first-round-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-0",
+      "src-s21-career-1",
+      "src-s21-career-2",
+      "src-s21-extra-0"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-first-round-enzo-r1",
+    "recordId": "stat-s21-first-round-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-3",
+      "src-s21-career-4",
+      "src-s21-career-5",
+      "src-s21-extra-0"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-first-round-dias-r1",
+    "recordId": "stat-s21-first-round-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-6",
+      "src-s21-career-7",
+      "src-s21-career-8",
+      "src-s21-extra-0"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-stat-s21-first-round-matheus-medeiros-r1",
+    "recordId": "stat-s21-first-round-matheus-medeiros",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-9",
+      "src-s21-career-10",
+      "src-s21-career-11",
+      "src-s21-extra-0"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  },
+  {
+    "id": "rev-extras-s021-r1",
+    "recordId": "extras-s021",
+    "recordKind": "extras",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-extra-0",
+      "src-s21-extra-1",
+      "src-s21-extra-2",
+      "src-s21-extra-3",
+      "src-s21-extra-4"
+    ],
+    "batchId": "batch-s21-full-season",
+    "createdAt": "2026-12-02T13:47:43.708Z"
+  }
+]

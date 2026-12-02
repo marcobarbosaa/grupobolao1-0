@@ -1,0 +1,44 @@
+[
+  {
+    "id": "history-s21-russo",
+    "playerId": "russo",
+    "seasonId": "season-021",
+    "teamId": "toronto-raptors"
+  },
+  {
+    "id": "history-s21-enzo",
+    "playerId": "enzo",
+    "seasonId": "season-021",
+    "teamId": "san-antonio-spurs"
+  },
+  {
+    "id": "history-s21-dias",
+    "playerId": "dias",
+    "seasonId": "season-021",
+    "teamId": "portland-trail-blazers"
+  },
+  {
+    "id": "history-s21-matheus-medeiros",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-021",
+    "teamId": "portland-trail-blazers"
+  },
+  {
+    "id": "history-s21-guilherme",
+    "playerId": "guilherme",
+    "seasonId": "season-021",
+    "teamId": "cleveland-cavaliers"
+  },
+  {
+    "id": "history-s21-abel",
+    "playerId": "abel",
+    "seasonId": "season-021",
+    "teamId": "boston-celtics"
+  },
+  {
+    "id": "history-s21-nando",
+    "playerId": "nando",
+    "seasonId": "season-021",
+    "teamId": "los-angeles-lakers"
+  }
+]

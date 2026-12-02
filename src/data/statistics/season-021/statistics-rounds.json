@@ -1,0 +1,642 @@
+[
+  {
+    "id": "stat-s21-first-round-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-021",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "los-angeles-lakers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-0",
+      "src-s21-round-1"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 28.2,
+        "ppg": 15.2,
+        "rpg": 7,
+        "apg": 3.4,
+        "spg": 0.8,
+        "bpg": 1,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 47.1,
+        "threePct": 0,
+        "ftPct": 80
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-round-0",
+        "src-s21-round-1"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s21-quarterfinals-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-021",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "los-angeles-lakers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-3",
+      "src-s21-round-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4
+      },
+      "averages": {
+        "mpg": 27.5,
+        "ppg": 12.3,
+        "rpg": 4.5,
+        "apg": 2.5,
+        "spg": 0.7,
+        "bpg": 1.7,
+        "topg": 2.5
+      },
+      "percentages": {
+        "fgPct": 37.8,
+        "threePct": 0,
+        "ftPct": 93.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-round-3",
+        "src-s21-round-2"
+      ],
+      "expectedGames": 4,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s21-first-round-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-021",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-4",
+      "src-s21-round-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 29,
+        "ppg": 19.2,
+        "rpg": 4.6,
+        "apg": 4.8,
+        "spg": 0.2,
+        "bpg": 1.6,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 50,
+        "threePct": 56,
+        "ftPct": 71.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-round-4",
+        "src-s21-round-5"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s21-quarterfinals-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-021",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-7",
+      "src-s21-round-6"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4
+      },
+      "averages": {
+        "mpg": 29,
+        "ppg": 18.5,
+        "rpg": 2.3,
+        "apg": 3.3,
+        "spg": 2,
+        "bpg": 0.3,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 44.4,
+        "threePct": 32.3,
+        "ftPct": 88.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-round-7",
+        "src-s21-round-6"
+      ],
+      "expectedGames": 4,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s21-first-round-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-021",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "boston-celtics",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-8",
+      "src-s21-round-9"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 0
+      },
+      "averages": {
+        "mpg": 15.7,
+        "ppg": 11.5,
+        "rpg": 5,
+        "apg": 0,
+        "spg": 0.5,
+        "bpg": 1.3,
+        "topg": 1
+      },
+      "percentages": {
+        "fgPct": 50,
+        "threePct": 0,
+        "ftPct": 75
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-round-8",
+        "src-s21-round-9"
+      ],
+      "expectedGames": 4,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s21-quarterfinals-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-021",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "boston-celtics",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-round-11",
+      "src-s21-round-10"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 1
+      },
+      "averages": {
+        "mpg": 19.5,
+        "ppg": 12.3,
+        "rpg": 5.5,
+        "apg": 0.7,
+        "spg": 0.3,
+        "bpg": 0.7,
+        "topg": 1.3
+      },
+      "percentages": {
+        "fgPct": 50,
+        "threePct": 0,
+        "ftPct": 75
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-round-11",
+        "src-s21-round-10"
+      ],
+      "expectedGames": 4,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s21-first-round-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-021",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "toronto-raptors",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-0",
+      "src-s21-career-1",
+      "src-s21-career-2",
+      "src-s21-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6,
+        "minutes": 177,
+        "points": 122,
+        "rebounds": 0,
+        "assists": 39,
+        "steals": 8,
+        "blocks": 2,
+        "turnovers": 13,
+        "fgm": 46,
+        "fga": 89,
+        "threePm": 12,
+        "threePa": 33,
+        "ftm": 18,
+        "fta": 22,
+        "fouls": 19,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.5,
+        "ppg": 20.3,
+        "rpg": 0,
+        "apg": 6.5,
+        "spg": 1.3,
+        "bpg": 0.3,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 51.7,
+        "threePct": 36.4,
+        "ftPct": 81.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-career-0",
+        "src-s21-career-1",
+        "src-s21-career-2",
+        "src-s21-extra-0"
+      ],
+      "expectedGames": 6,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  },
+  {
+    "id": "stat-s21-first-round-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-021",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-3",
+      "src-s21-career-4",
+      "src-s21-career-5",
+      "src-s21-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 122,
+        "points": 52,
+        "rebounds": 31,
+        "assists": 29,
+        "steals": 4,
+        "blocks": 0,
+        "turnovers": 6,
+        "fgm": 20,
+        "fga": 38,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 12,
+        "fta": 16,
+        "fouls": 13,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 24.4,
+        "ppg": 10.4,
+        "rpg": 6.2,
+        "apg": 5.8,
+        "spg": 0.8,
+        "bpg": 0,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 52.6,
+        "threePct": 0,
+        "ftPct": 75
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-career-3",
+        "src-s21-career-4",
+        "src-s21-career-5",
+        "src-s21-extra-0"
+      ],
+      "expectedGames": 5,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  },
+  {
+    "id": "stat-s21-first-round-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-021",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-6",
+      "src-s21-career-7",
+      "src-s21-career-8",
+      "src-s21-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 167,
+        "points": 97,
+        "rebounds": 6,
+        "assists": 51,
+        "steals": 7,
+        "blocks": 0,
+        "turnovers": 13,
+        "fgm": 32,
+        "fga": 67,
+        "threePm": 18,
+        "threePa": 43,
+        "ftm": 15,
+        "fta": 16,
+        "fouls": 17,
+        "doubleDoubles": 3,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33.4,
+        "ppg": 19.4,
+        "rpg": 1.2,
+        "apg": 10.2,
+        "spg": 1.4,
+        "bpg": 0,
+        "topg": 2.6
+      },
+      "percentages": {
+        "fgPct": 47.8,
+        "threePct": 41.9,
+        "ftPct": 93.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-career-6",
+        "src-s21-career-7",
+        "src-s21-career-8",
+        "src-s21-extra-0"
+      ],
+      "expectedGames": 5,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  },
+  {
+    "id": "stat-s21-first-round-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-021",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-9",
+      "src-s21-career-10",
+      "src-s21-career-11",
+      "src-s21-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 3,
+        "minutes": 141,
+        "points": 66,
+        "rebounds": 27,
+        "assists": 14,
+        "steals": 6,
+        "blocks": 7,
+        "turnovers": 6,
+        "fgm": 30,
+        "fga": 55,
+        "threePm": 0,
+        "threePa": 3,
+        "ftm": 6,
+        "fta": 10,
+        "fouls": 15,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.2,
+        "ppg": 13.2,
+        "rpg": 5.4,
+        "apg": 2.8,
+        "spg": 1.2,
+        "bpg": 1.4,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 54.5,
+        "threePct": 0,
+        "ftPct": 60
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s21-career-9",
+        "src-s21-career-10",
+        "src-s21-career-11",
+        "src-s21-extra-0"
+      ],
+      "expectedGames": 5,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  }
+]

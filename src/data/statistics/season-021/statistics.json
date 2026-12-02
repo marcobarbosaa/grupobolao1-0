@@ -1,0 +1,897 @@
+[
+  {
+    "id": "stat-s21-regular-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-021",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "toronto-raptors",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-0",
+      "src-s21-career-1",
+      "src-s21-career-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2427,
+        "points": 1622,
+        "rebounds": 9,
+        "assists": 602,
+        "steals": 108,
+        "blocks": 27,
+        "turnovers": 167,
+        "fgm": 577,
+        "fga": 1179,
+        "threePm": 203,
+        "threePa": 467,
+        "ftm": 265,
+        "fta": 308,
+        "fouls": 216,
+        "doubleDoubles": 19,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.6,
+        "ppg": 19.8,
+        "rpg": 0.1,
+        "apg": 7.3,
+        "spg": 1.3,
+        "bpg": 0.3,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 48.9,
+        "threePct": 43.5,
+        "ftPct": 86
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-regular-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-021",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-3",
+      "src-s21-career-4",
+      "src-s21-career-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 77,
+        "gs": 77,
+        "minutes": 1833,
+        "points": 866,
+        "rebounds": 411,
+        "assists": 311,
+        "steals": 87,
+        "blocks": 51,
+        "turnovers": 130,
+        "fgm": 347,
+        "fga": 731,
+        "threePm": 12,
+        "threePa": 25,
+        "ftm": 160,
+        "fta": 194,
+        "fouls": 142,
+        "doubleDoubles": 5,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 23.8,
+        "ppg": 11.2,
+        "rpg": 5.3,
+        "apg": 4,
+        "spg": 1.1,
+        "bpg": 0.7,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 47.5,
+        "threePct": 48,
+        "ftPct": 82.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-regular-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-021",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-6",
+      "src-s21-career-7",
+      "src-s21-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2499,
+        "points": 1634,
+        "rebounds": 114,
+        "assists": 723,
+        "steals": 99,
+        "blocks": 21,
+        "turnovers": 184,
+        "fgm": 548,
+        "fga": 1190,
+        "threePm": 300,
+        "threePa": 703,
+        "ftm": 238,
+        "fta": 265,
+        "fouls": 202,
+        "doubleDoubles": 30,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 30.5,
+        "ppg": 19.9,
+        "rpg": 1.4,
+        "apg": 8.8,
+        "spg": 1.2,
+        "bpg": 0.3,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 46.1,
+        "threePct": 42.7,
+        "ftPct": 89.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-regular-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-021",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-9",
+      "src-s21-career-10",
+      "src-s21-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 41,
+        "gs": 32,
+        "minutes": 985,
+        "points": 508,
+        "rebounds": 256,
+        "assists": 93,
+        "steals": 29,
+        "blocks": 52,
+        "turnovers": 52,
+        "fgm": 196,
+        "fga": 425,
+        "threePm": 1,
+        "threePa": 6,
+        "ftm": 115,
+        "fta": 132,
+        "fouls": 87,
+        "doubleDoubles": 4,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 24,
+        "ppg": 12.4,
+        "rpg": 6.2,
+        "apg": 2.3,
+        "spg": 0.7,
+        "bpg": 1.3,
+        "topg": 1.3
+      },
+      "percentages": {
+        "fgPct": 46.1,
+        "threePct": 16.7,
+        "ftPct": 87.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-regular-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-021",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-12",
+      "src-s21-career-13",
+      "src-s21-career-14"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 77,
+        "gs": 77,
+        "minutes": 2195,
+        "points": 1601,
+        "rebounds": 413,
+        "assists": 366,
+        "steals": 67,
+        "blocks": 84,
+        "turnovers": 144,
+        "fgm": 577,
+        "fga": 1288,
+        "threePm": 205,
+        "threePa": 532,
+        "ftm": 242,
+        "fta": 284,
+        "fouls": 154,
+        "doubleDoubles": 5,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.5,
+        "ppg": 20.8,
+        "rpg": 5.4,
+        "apg": 4.8,
+        "spg": 0.9,
+        "bpg": 1.1,
+        "topg": 1.9
+      },
+      "percentages": {
+        "fgPct": 44.8,
+        "threePct": 38.5,
+        "ftPct": 85.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-regular-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-021",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "boston-celtics",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-15",
+      "src-s21-career-16",
+      "src-s21-career-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 79,
+        "gs": 32,
+        "minutes": 1506,
+        "points": 759,
+        "rebounds": 463,
+        "assists": 41,
+        "steals": 42,
+        "blocks": 82,
+        "turnovers": 82,
+        "fgm": 314,
+        "fga": 669,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 131,
+        "fta": 169,
+        "fouls": 129,
+        "doubleDoubles": 7,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 19.1,
+        "ppg": 9.6,
+        "rpg": 5.9,
+        "apg": 0.5,
+        "spg": 0.5,
+        "bpg": 1,
+        "topg": 1
+      },
+      "percentages": {
+        "fgPct": 46.9,
+        "threePct": 0,
+        "ftPct": 77.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-regular-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-021",
+    "phaseId": "regular",
+    "scope": "all-teams",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-18",
+      "src-s21-career-19",
+      "src-s21-career-20"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2064,
+        "points": 1160,
+        "rebounds": 493,
+        "assists": 217,
+        "steals": 56,
+        "blocks": 118,
+        "turnovers": 147,
+        "fgm": 462,
+        "fga": 1050,
+        "threePm": 2,
+        "threePa": 13,
+        "ftm": 234,
+        "fta": 286,
+        "fouls": 184,
+        "doubleDoubles": 8,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 25.2,
+        "ppg": 14.1,
+        "rpg": 6,
+        "apg": 2.6,
+        "spg": 0.7,
+        "bpg": 1.4,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 44,
+        "threePct": 15.4,
+        "ftPct": 81.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-playoffs-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-021",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "toronto-raptors",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-0",
+      "src-s21-career-1",
+      "src-s21-career-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6,
+        "minutes": 177,
+        "points": 122,
+        "rebounds": 0,
+        "assists": 39,
+        "steals": 8,
+        "blocks": 2,
+        "turnovers": 13,
+        "fgm": 46,
+        "fga": 89,
+        "threePm": 12,
+        "threePa": 33,
+        "ftm": 18,
+        "fta": 22,
+        "fouls": 19,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.5,
+        "ppg": 20.3,
+        "rpg": 0,
+        "apg": 6.5,
+        "spg": 1.3,
+        "bpg": 0.3,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 51.7,
+        "threePct": 36.4,
+        "ftPct": 81.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-playoffs-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-021",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-3",
+      "src-s21-career-4",
+      "src-s21-career-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 122,
+        "points": 52,
+        "rebounds": 31,
+        "assists": 29,
+        "steals": 4,
+        "blocks": 0,
+        "turnovers": 6,
+        "fgm": 20,
+        "fga": 38,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 12,
+        "fta": 16,
+        "fouls": 13,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 24.4,
+        "ppg": 10.4,
+        "rpg": 6.2,
+        "apg": 5.8,
+        "spg": 0.8,
+        "bpg": 0,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 52.6,
+        "threePct": 0,
+        "ftPct": 75
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-playoffs-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-021",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-6",
+      "src-s21-career-7",
+      "src-s21-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 167,
+        "points": 97,
+        "rebounds": 6,
+        "assists": 51,
+        "steals": 7,
+        "blocks": 0,
+        "turnovers": 13,
+        "fgm": 32,
+        "fga": 67,
+        "threePm": 18,
+        "threePa": 43,
+        "ftm": 15,
+        "fta": 16,
+        "fouls": 17,
+        "doubleDoubles": 3,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33.4,
+        "ppg": 19.4,
+        "rpg": 1.2,
+        "apg": 10.2,
+        "spg": 1.4,
+        "bpg": 0,
+        "topg": 2.6
+      },
+      "percentages": {
+        "fgPct": 47.8,
+        "threePct": 41.9,
+        "ftPct": 93.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-playoffs-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-021",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "portland-trail-blazers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-9",
+      "src-s21-career-10",
+      "src-s21-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 3,
+        "minutes": 141,
+        "points": 66,
+        "rebounds": 27,
+        "assists": 14,
+        "steals": 6,
+        "blocks": 7,
+        "turnovers": 6,
+        "fgm": 30,
+        "fga": 55,
+        "threePm": 0,
+        "threePa": 3,
+        "ftm": 6,
+        "fta": 10,
+        "fouls": 15,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.2,
+        "ppg": 13.2,
+        "rpg": 5.4,
+        "apg": 2.8,
+        "spg": 1.2,
+        "bpg": 1.4,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 54.5,
+        "threePct": 0,
+        "ftPct": 60
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-playoffs-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-021",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "cleveland-cavaliers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-12",
+      "src-s21-career-13",
+      "src-s21-career-14"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 9,
+        "gs": 9,
+        "minutes": 261,
+        "points": 170,
+        "rebounds": 32,
+        "assists": 37,
+        "steals": 9,
+        "blocks": 9,
+        "turnovers": 18,
+        "fgm": 64,
+        "fga": 135,
+        "threePm": 24,
+        "threePa": 56,
+        "ftm": 18,
+        "fta": 23,
+        "fouls": 24,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29,
+        "ppg": 18.9,
+        "rpg": 3.6,
+        "apg": 4.1,
+        "spg": 1,
+        "bpg": 1,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 47.4,
+        "threePct": 42.9,
+        "ftPct": 78.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-playoffs-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-021",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "boston-celtics",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-15",
+      "src-s21-career-16",
+      "src-s21-career-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 8,
+        "gs": 1,
+        "minutes": 141,
+        "points": 95,
+        "rebounds": 42,
+        "assists": 3,
+        "steals": 3,
+        "blocks": 8,
+        "turnovers": 9,
+        "fgm": 37,
+        "fga": 74,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 21,
+        "fta": 28,
+        "fouls": 18,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 17.6,
+        "ppg": 11.9,
+        "rpg": 5.3,
+        "apg": 0.4,
+        "spg": 0.4,
+        "bpg": 1,
+        "topg": 1.1
+      },
+      "percentages": {
+        "fgPct": 50,
+        "threePct": 0,
+        "ftPct": 75
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s21-playoffs-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-021",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "los-angeles-lakers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s21-career-18",
+      "src-s21-career-19",
+      "src-s21-career-20"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 9,
+        "gs": 9,
+        "minutes": 251,
+        "points": 125,
+        "rebounds": 53,
+        "assists": 27,
+        "steals": 7,
+        "blocks": 12,
+        "turnovers": 18,
+        "fgm": 49,
+        "fga": 113,
+        "threePm": 0,
+        "threePa": 1,
+        "ftm": 27,
+        "fta": 31,
+        "fouls": 20,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 27.9,
+        "ppg": 13.9,
+        "rpg": 5.9,
+        "apg": 3,
+        "spg": 0.8,
+        "bpg": 1.3,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 43.4,
+        "threePct": 0,
+        "ftPct": 87.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  }
+]
