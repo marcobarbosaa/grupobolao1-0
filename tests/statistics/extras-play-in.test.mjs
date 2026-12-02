@@ -9,7 +9,7 @@ const readSeason = (id) =>
   )[0];
 
 test("Play-in era preserves original regular-season ranks and playoff seeds", () => {
-  for (const id of ["season-016", "season-017", "season-018"]) {
+  for (const id of ["season-016", "season-017", "season-018", "season-019"]) {
     const extra = readSeason(id);
     assert.equal(seasonExtrasSchema.safeParse(extra).success, true);
     assert.equal(seasonExtrasSchema.safeParse({ ...extra, seasonId: "season-015" }).success, false);

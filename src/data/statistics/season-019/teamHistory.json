@@ -1,0 +1,80 @@
+[
+  {
+    "id": "history-s19-jonas",
+    "playerId": "jonas",
+    "seasonId": "season-019",
+    "teamId": "new-york-knicks"
+  },
+  {
+    "id": "history-s19-tailan",
+    "playerId": "tailan",
+    "seasonId": "season-019",
+    "teamId": "new-york-knicks"
+  },
+  {
+    "id": "history-s19-dias",
+    "playerId": "dias",
+    "seasonId": "season-019",
+    "teamId": "dallas-mavericks"
+  },
+  {
+    "id": "history-s19-guilherme",
+    "playerId": "guilherme",
+    "seasonId": "season-019",
+    "teamId": "dallas-mavericks"
+  },
+  {
+    "id": "history-s19-marco-barbosa",
+    "playerId": "marco-barbosa",
+    "seasonId": "season-019",
+    "teamId": "denver-nuggets"
+  },
+  {
+    "id": "history-s19-cristiano-ronaldo",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-019",
+    "teamId": "denver-nuggets"
+  },
+  {
+    "id": "history-s19-russo",
+    "playerId": "russo",
+    "seasonId": "season-019",
+    "teamId": "detroit-pistons"
+  },
+  {
+    "id": "history-s19-nando",
+    "playerId": "nando",
+    "seasonId": "season-019",
+    "teamId": "san-antonio-spurs"
+  },
+  {
+    "id": "history-s19-fabio-carvalho",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-019",
+    "teamId": "san-antonio-spurs"
+  },
+  {
+    "id": "history-s19-enzo",
+    "playerId": "enzo",
+    "seasonId": "season-019",
+    "teamId": "san-antonio-spurs"
+  },
+  {
+    "id": "history-s19-gam-mori",
+    "playerId": "gam-mori",
+    "seasonId": "season-019",
+    "teamId": "minnesota-timberwolves"
+  },
+  {
+    "id": "history-s19-abel",
+    "playerId": "abel",
+    "seasonId": "season-019",
+    "teamId": "minnesota-timberwolves"
+  },
+  {
+    "id": "history-s19-matheus-medeiros",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-019",
+    "teamId": "philadelphia-76ers"
+  }
+]

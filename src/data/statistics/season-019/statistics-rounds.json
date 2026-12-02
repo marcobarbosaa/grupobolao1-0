@@ -1,0 +1,1314 @@
+[
+  {
+    "id": "stat-s19-first-round-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-0",
+      "src-s19-round-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 35.7,
+        "ppg": 25.1,
+        "rpg": 8,
+        "apg": 6.7,
+        "spg": 2,
+        "bpg": 1.3,
+        "topg": 2.4
+      },
+      "percentages": {
+        "fgPct": 48.8,
+        "threePct": 52.5,
+        "ftPct": 85.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-0",
+        "src-s19-round-2"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-1",
+      "src-s19-round-3"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 34,
+        "ppg": 25.3,
+        "rpg": 3.1,
+        "apg": 8.4,
+        "spg": 1.1,
+        "bpg": 0.3,
+        "topg": 2.6
+      },
+      "percentages": {
+        "fgPct": 49.2,
+        "threePct": 43.2,
+        "ftPct": 91.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-1",
+        "src-s19-round-3"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-quarterfinals-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-019",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-6",
+      "src-s19-round-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 36,
+        "ppg": 26,
+        "rpg": 7.9,
+        "apg": 5.1,
+        "spg": 3.1,
+        "bpg": 1.4,
+        "topg": 2.4
+      },
+      "percentages": {
+        "fgPct": 38.8,
+        "threePct": 31.6,
+        "ftPct": 76.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-6",
+        "src-s19-round-5"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-quarterfinals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-019",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-7",
+      "src-s19-round-4"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 7
+      },
+      "averages": {
+        "mpg": 34,
+        "ppg": 27.7,
+        "rpg": 0.7,
+        "apg": 7.4,
+        "spg": 1.7,
+        "bpg": 0.3,
+        "topg": 2.7
+      },
+      "percentages": {
+        "fgPct": 47.8,
+        "threePct": 39.2,
+        "ftPct": 83.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-7",
+        "src-s19-round-4"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-conference-finals-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-019",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-9",
+      "src-s19-round-10"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 36.3,
+        "ppg": 29.3,
+        "rpg": 7.3,
+        "apg": 6.2,
+        "spg": 1.7,
+        "bpg": 1.5,
+        "topg": 1.3
+      },
+      "percentages": {
+        "fgPct": 45.9,
+        "threePct": 45,
+        "ftPct": 81.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-9",
+        "src-s19-round-10"
+      ],
+      "expectedGames": 6,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-conference-finals-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-019",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-8",
+      "src-s19-round-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 33.7,
+        "ppg": 24.8,
+        "rpg": 1.8,
+        "apg": 8.8,
+        "spg": 1.7,
+        "bpg": 0.5,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 48.9,
+        "threePct": 50,
+        "ftPct": 96.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-8",
+        "src-s19-round-11"
+      ],
+      "expectedGames": 6,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-12",
+      "src-s19-round-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 29.8,
+        "ppg": 13.6,
+        "rpg": 7.2,
+        "apg": 2.6,
+        "spg": 0.6,
+        "bpg": 2,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 53.7,
+        "threePct": 0,
+        "ftPct": 90.9
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-12",
+        "src-s19-round-17"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-13",
+      "src-s19-round-16"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 29.2,
+        "ppg": 11.8,
+        "rpg": 6,
+        "apg": 6.2,
+        "spg": 1.4,
+        "bpg": 1.6,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 50,
+        "threePct": 0,
+        "ftPct": 83.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-13",
+        "src-s19-round-16"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-14",
+      "src-s19-round-15"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 28.4,
+        "ppg": 16.4,
+        "rpg": 7.4,
+        "apg": 0.6,
+        "spg": 1,
+        "bpg": 1,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 60,
+        "threePct": 41.7,
+        "ftPct": 50
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-14",
+        "src-s19-round-15"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-quarterfinals-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-019",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-23",
+      "src-s19-round-18"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 30.8,
+        "ppg": 19.8,
+        "rpg": 6.8,
+        "apg": 3,
+        "spg": 1.4,
+        "bpg": 1.2,
+        "topg": 1
+      },
+      "percentages": {
+        "fgPct": 58,
+        "threePct": 0,
+        "ftPct": 76
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-23",
+        "src-s19-round-18"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-quarterfinals-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-019",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-22",
+      "src-s19-round-19"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 30,
+        "ppg": 11.4,
+        "rpg": 6.2,
+        "apg": 8,
+        "spg": 1.6,
+        "bpg": 0.6,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 56.1,
+        "threePct": 0,
+        "ftPct": 64.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-22",
+        "src-s19-round-19"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-quarterfinals-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-019",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-21",
+      "src-s19-round-20"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 29.4,
+        "ppg": 14,
+        "rpg": 8.4,
+        "apg": 0.4,
+        "spg": 0.2,
+        "bpg": 0.8,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 63.3,
+        "threePct": 20,
+        "ftPct": 87.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-21",
+        "src-s19-round-20"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-conference-finals-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-019",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-24",
+      "src-s19-round-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 31.3,
+        "ppg": 20.3,
+        "rpg": 9.8,
+        "apg": 3.8,
+        "spg": 1.5,
+        "bpg": 1.5,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 64.1,
+        "threePct": 0,
+        "ftPct": 100
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-24",
+        "src-s19-round-29"
+      ],
+      "expectedGames": 6,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-conference-finals-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-019",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-25",
+      "src-s19-round-28"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 31.2,
+        "ppg": 14.3,
+        "rpg": 7.2,
+        "apg": 7,
+        "spg": 1,
+        "bpg": 1,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 48,
+        "threePct": 50,
+        "ftPct": 80
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-25",
+        "src-s19-round-28"
+      ],
+      "expectedGames": 6,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-conference-finals-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-019",
+    "phaseId": "conference-finals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-26",
+      "src-s19-round-27"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 6,
+        "gs": 6
+      },
+      "averages": {
+        "mpg": 28.3,
+        "ppg": 10.8,
+        "rpg": 9.2,
+        "apg": 0.8,
+        "spg": 0.5,
+        "bpg": 2.2,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 51.2,
+        "threePct": 44.4,
+        "ftPct": 82.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-26",
+        "src-s19-round-27"
+      ],
+      "expectedGames": 6,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-nba-finals-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-019",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-34",
+      "src-s19-round-31"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 29.4,
+        "ppg": 24.4,
+        "rpg": 8,
+        "apg": 3.6,
+        "spg": 0.4,
+        "bpg": 1.2,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 56.4,
+        "threePct": 50,
+        "ftPct": 84.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-34",
+        "src-s19-round-31"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-nba-finals-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-019",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-35",
+      "src-s19-round-30"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 30.4,
+        "ppg": 14.6,
+        "rpg": 5.6,
+        "apg": 8.2,
+        "spg": 1.6,
+        "bpg": 1.2,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 49.1,
+        "threePct": 0,
+        "ftPct": 77.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-35",
+        "src-s19-round-30"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-nba-finals-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-019",
+    "phaseId": "nba-finals",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-round-33",
+      "src-s19-round-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5
+      },
+      "averages": {
+        "mpg": 27.8,
+        "ppg": 10.6,
+        "rpg": 7,
+        "apg": 1,
+        "spg": 0.6,
+        "bpg": 1,
+        "topg": 1.4
+      },
+      "percentages": {
+        "fgPct": 44,
+        "threePct": 30,
+        "ftPct": 85.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-round-33",
+        "src-s19-round-32"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-jonas",
+    "kind": "phase",
+    "playerId": "jonas",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-0",
+      "src-s19-career-1",
+      "src-s19-career-2",
+      "src-s19-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4,
+        "minutes": 113,
+        "points": 85,
+        "rebounds": 32,
+        "assists": 8,
+        "steals": 1,
+        "blocks": 2,
+        "turnovers": 11,
+        "fgm": 29,
+        "fga": 62,
+        "threePm": 11,
+        "threePa": 26,
+        "ftm": 16,
+        "fta": 19,
+        "fouls": 15,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.3,
+        "ppg": 21.3,
+        "rpg": 8,
+        "apg": 2,
+        "spg": 0.3,
+        "bpg": 0.5,
+        "topg": 2.8
+      },
+      "percentages": {
+        "fgPct": 46.8,
+        "threePct": 42.3,
+        "ftPct": 84.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-career-0",
+        "src-s19-career-1",
+        "src-s19-career-2",
+        "src-s19-extra-0"
+      ],
+      "expectedGames": 4,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-tailan",
+    "kind": "phase",
+    "playerId": "tailan",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-3",
+      "src-s19-career-4",
+      "src-s19-career-5",
+      "src-s19-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4,
+        "minutes": 122,
+        "points": 67,
+        "rebounds": 10,
+        "assists": 19,
+        "steals": 2,
+        "blocks": 5,
+        "turnovers": 7,
+        "fgm": 19,
+        "fga": 36,
+        "threePm": 7,
+        "threePa": 17,
+        "ftm": 22,
+        "fta": 22,
+        "fouls": 12,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 30.5,
+        "ppg": 16.8,
+        "rpg": 2.5,
+        "apg": 4.7,
+        "spg": 0.5,
+        "bpg": 1.3,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 52.8,
+        "threePct": 41.2,
+        "ftPct": 100
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-career-3",
+        "src-s19-career-4",
+        "src-s19-career-5",
+        "src-s19-extra-0"
+      ],
+      "expectedGames": 4,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-30",
+      "src-s19-career-31",
+      "src-s19-career-32",
+      "src-s19-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 165,
+        "points": 91,
+        "rebounds": 35,
+        "assists": 42,
+        "steals": 3,
+        "blocks": 1,
+        "turnovers": 11,
+        "fgm": 37,
+        "fga": 80,
+        "threePm": 4,
+        "threePa": 13,
+        "ftm": 13,
+        "fta": 16,
+        "fouls": 11,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33,
+        "ppg": 18.2,
+        "rpg": 7,
+        "apg": 8.4,
+        "spg": 0.6,
+        "bpg": 0.2,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 46.2,
+        "threePct": 30.8,
+        "ftPct": 81.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-career-30",
+        "src-s19-career-31",
+        "src-s19-career-32",
+        "src-s19-extra-0"
+      ],
+      "expectedGames": 5,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  },
+  {
+    "id": "stat-s19-first-round-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-019",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-33",
+      "src-s19-career-34",
+      "src-s19-career-35",
+      "src-s19-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 144,
+        "points": 83,
+        "rebounds": 38,
+        "assists": 6,
+        "steals": 1,
+        "blocks": 1,
+        "turnovers": 5,
+        "fgm": 35,
+        "fga": 67,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 13,
+        "fta": 15,
+        "fouls": 15,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.8,
+        "ppg": 16.6,
+        "rpg": 7.6,
+        "apg": 1.2,
+        "spg": 0.2,
+        "bpg": 0.2,
+        "topg": 1
+      },
+      "percentages": {
+        "fgPct": 52.2,
+        "threePct": 0,
+        "ftPct": 86.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s19-career-33",
+        "src-s19-career-34",
+        "src-s19-career-35",
+        "src-s19-extra-0"
+      ],
+      "expectedGames": 5,
+      "note": "Total dos playoffs atribuído à primeira rodada; eliminação confirmada pela chave original."
+    }
+  }
+]

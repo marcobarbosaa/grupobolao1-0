@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "stat-s19-regular-jonas",
+    "kind": "phase",
+    "playerId": "jonas",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-0",
+      "src-s19-career-1",
+      "src-s19-career-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 72,
+        "gs": 72,
+        "minutes": 1962,
+        "points": 1290,
+        "rebounds": 560,
+        "assists": 226,
+        "steals": 46,
+        "blocks": 45,
+        "turnovers": 96,
+        "fgm": 394,
+        "fga": 894,
+        "threePm": 189,
+        "threePa": 430,
+        "ftm": 313,
+        "fta": 361,
+        "fouls": 165,
+        "doubleDoubles": 16,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 27.3,
+        "ppg": 17.9,
+        "rpg": 7.8,
+        "apg": 3.1,
+        "spg": 0.6,
+        "bpg": 0.6,
+        "topg": 1.3
+      },
+      "percentages": {
+        "fgPct": 44.1,
+        "threePct": 44,
+        "ftPct": 86.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-tailan",
+    "kind": "phase",
+    "playerId": "tailan",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-3",
+      "src-s19-career-4",
+      "src-s19-career-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 35,
+        "gs": 35,
+        "minutes": 1003,
+        "points": 560,
+        "rebounds": 124,
+        "assists": 146,
+        "steals": 32,
+        "blocks": 21,
+        "turnovers": 79,
+        "fgm": 177,
+        "fga": 368,
+        "threePm": 53,
+        "threePa": 139,
+        "ftm": 153,
+        "fta": 162,
+        "fouls": 83,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.7,
+        "ppg": 16,
+        "rpg": 3.5,
+        "apg": 4.2,
+        "spg": 0.9,
+        "bpg": 0.6,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 48.1,
+        "threePct": 38.1,
+        "ftPct": 94.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-6",
+      "src-s19-career-7",
+      "src-s19-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 43,
+        "gs": 43,
+        "minutes": 1345,
+        "points": 1148,
+        "rebounds": 80,
+        "assists": 329,
+        "steals": 55,
+        "blocks": 6,
+        "turnovers": 100,
+        "fgm": 376,
+        "fga": 758,
+        "threePm": 196,
+        "threePa": 463,
+        "ftm": 200,
+        "fta": 236,
+        "fouls": 126,
+        "doubleDoubles": 11,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 31.3,
+        "ppg": 26.7,
+        "rpg": 1.9,
+        "apg": 7.7,
+        "spg": 1.3,
+        "bpg": 0.1,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 49.6,
+        "threePct": 42.3,
+        "ftPct": 84.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-9",
+      "src-s19-career-10",
+      "src-s19-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 77,
+        "gs": 77,
+        "minutes": 2535,
+        "points": 2168,
+        "rebounds": 606,
+        "assists": 382,
+        "steals": 96,
+        "blocks": 97,
+        "turnovers": 158,
+        "fgm": 713,
+        "fga": 1461,
+        "threePm": 250,
+        "threePa": 585,
+        "ftm": 492,
+        "fta": 595,
+        "fouls": 191,
+        "doubleDoubles": 22,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 32.9,
+        "ppg": 28.2,
+        "rpg": 7.9,
+        "apg": 5,
+        "spg": 1.2,
+        "bpg": 1.3,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 48.8,
+        "threePct": 42.7,
+        "ftPct": 82.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-marco-barbosa",
+    "kind": "phase",
+    "playerId": "marco-barbosa",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-12",
+      "src-s19-career-13",
+      "src-s19-career-14"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 68,
+        "gs": 68,
+        "minutes": 1979,
+        "points": 1369,
+        "rebounds": 335,
+        "assists": 247,
+        "steals": 88,
+        "blocks": 38,
+        "turnovers": 146,
+        "fgm": 408,
+        "fga": 954,
+        "threePm": 137,
+        "threePa": 348,
+        "ftm": 416,
+        "fta": 463,
+        "fouls": 118,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.1,
+        "ppg": 20.1,
+        "rpg": 4.9,
+        "apg": 3.6,
+        "spg": 1.3,
+        "bpg": 0.6,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 42.8,
+        "threePct": 39.4,
+        "ftPct": 89.8
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-cristiano-ronaldo",
+    "kind": "phase",
+    "playerId": "cristiano-ronaldo",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "denver-nuggets",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-15",
+      "src-s19-career-16",
+      "src-s19-career-17"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2627,
+        "points": 1446,
+        "rebounds": 734,
+        "assists": 532,
+        "steals": 102,
+        "blocks": 60,
+        "turnovers": 179,
+        "fgm": 549,
+        "fga": 952,
+        "threePm": 8,
+        "threePa": 29,
+        "ftm": 340,
+        "fta": 563,
+        "fouls": 233,
+        "doubleDoubles": 35,
+        "tripleDoubles": 1
+      },
+      "averages": {
+        "mpg": 32,
+        "ppg": 17.6,
+        "rpg": 9,
+        "apg": 6.5,
+        "spg": 1.2,
+        "bpg": 0.7,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 57.7,
+        "threePct": 27.6,
+        "ftPct": 60.4
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "detroit-pistons",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-18",
+      "src-s19-career-19",
+      "src-s19-career-20"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2370,
+        "points": 1774,
+        "rebounds": 52,
+        "assists": 531,
+        "steals": 85,
+        "blocks": 30,
+        "turnovers": 186,
+        "fgm": 625,
+        "fga": 1194,
+        "threePm": 193,
+        "threePa": 445,
+        "ftm": 331,
+        "fta": 410,
+        "fouls": 209,
+        "doubleDoubles": 9,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.9,
+        "ppg": 21.6,
+        "rpg": 0.6,
+        "apg": 6.5,
+        "spg": 1,
+        "bpg": 0.4,
+        "topg": 2.3
+      },
+      "percentages": {
+        "fgPct": 52.3,
+        "threePct": 43.4,
+        "ftPct": 80.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-21",
+      "src-s19-career-22",
+      "src-s19-career-23"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2273,
+        "points": 1339,
+        "rebounds": 644,
+        "assists": 232,
+        "steals": 77,
+        "blocks": 139,
+        "turnovers": 146,
+        "fgm": 514,
+        "fga": 947,
+        "threePm": 0,
+        "threePa": 14,
+        "ftm": 311,
+        "fta": 366,
+        "fouls": 217,
+        "doubleDoubles": 24,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 27.7,
+        "ppg": 16.3,
+        "rpg": 7.9,
+        "apg": 2.8,
+        "spg": 0.9,
+        "bpg": 1.7,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 54.3,
+        "threePct": 0,
+        "ftPct": 85
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-24",
+      "src-s19-career-25",
+      "src-s19-career-26"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2197,
+        "points": 1090,
+        "rebounds": 646,
+        "assists": 65,
+        "steals": 61,
+        "blocks": 98,
+        "turnovers": 102,
+        "fgm": 440,
+        "fga": 747,
+        "threePm": 43,
+        "threePa": 118,
+        "ftm": 167,
+        "fta": 219,
+        "fouls": 204,
+        "doubleDoubles": 16,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 26.8,
+        "ppg": 13.3,
+        "rpg": 7.9,
+        "apg": 0.8,
+        "spg": 0.7,
+        "bpg": 1.2,
+        "topg": 1.2
+      },
+      "percentages": {
+        "fgPct": 58.9,
+        "threePct": 36.4,
+        "ftPct": 76.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-27",
+      "src-s19-career-28",
+      "src-s19-career-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2293,
+        "points": 1034,
+        "rebounds": 515,
+        "assists": 471,
+        "steals": 78,
+        "blocks": 89,
+        "turnovers": 147,
+        "fgm": 393,
+        "fga": 756,
+        "threePm": 15,
+        "threePa": 41,
+        "ftm": 233,
+        "fta": 298,
+        "fouls": 164,
+        "doubleDoubles": 6,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28,
+        "ppg": 12.6,
+        "rpg": 6.3,
+        "apg": 5.7,
+        "spg": 1,
+        "bpg": 1.1,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 52,
+        "threePct": 36.6,
+        "ftPct": 78.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-30",
+      "src-s19-career-31",
+      "src-s19-career-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2499,
+        "points": 1474,
+        "rebounds": 476,
+        "assists": 613,
+        "steals": 88,
+        "blocks": 59,
+        "turnovers": 172,
+        "fgm": 571,
+        "fga": 1050,
+        "threePm": 60,
+        "threePa": 152,
+        "ftm": 272,
+        "fta": 318,
+        "fouls": 206,
+        "doubleDoubles": 27,
+        "tripleDoubles": 3
+      },
+      "averages": {
+        "mpg": 30.5,
+        "ppg": 18,
+        "rpg": 5.8,
+        "apg": 7.5,
+        "spg": 1.1,
+        "bpg": 0.7,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 54.4,
+        "threePct": 39.5,
+        "ftPct": 85.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-33",
+      "src-s19-career-34",
+      "src-s19-career-35"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 47,
+        "gs": 47,
+        "minutes": 1204,
+        "points": 761,
+        "rebounds": 360,
+        "assists": 35,
+        "steals": 27,
+        "blocks": 59,
+        "turnovers": 81,
+        "fgm": 326,
+        "fga": 540,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 109,
+        "fta": 143,
+        "fouls": 109,
+        "doubleDoubles": 11,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 25.6,
+        "ppg": 16.2,
+        "rpg": 7.7,
+        "apg": 0.7,
+        "spg": 0.6,
+        "bpg": 1.3,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 60.4,
+        "threePct": 0,
+        "ftPct": 76.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-regular-matheus-medeiros",
+    "kind": "phase",
+    "playerId": "matheus-medeiros",
+    "seasonId": "season-019",
+    "phaseId": "regular",
+    "scope": "team",
+    "teamId": "philadelphia-76ers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-36",
+      "src-s19-career-37",
+      "src-s19-career-38"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 82,
+        "gs": 82,
+        "minutes": 2435,
+        "points": 1565,
+        "rebounds": 880,
+        "assists": 239,
+        "steals": 86,
+        "blocks": 164,
+        "turnovers": 163,
+        "fgm": 609,
+        "fga": 1188,
+        "threePm": 4,
+        "threePa": 13,
+        "ftm": 343,
+        "fta": 408,
+        "fouls": 238,
+        "doubleDoubles": 52,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 29.7,
+        "ppg": 19.1,
+        "rpg": 10.7,
+        "apg": 2.9,
+        "spg": 1,
+        "bpg": 2,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 51.3,
+        "threePct": 30.8,
+        "ftPct": 84.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-jonas",
+    "kind": "phase",
+    "playerId": "jonas",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-0",
+      "src-s19-career-1",
+      "src-s19-career-2"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4,
+        "minutes": 113,
+        "points": 85,
+        "rebounds": 32,
+        "assists": 8,
+        "steals": 1,
+        "blocks": 2,
+        "turnovers": 11,
+        "fgm": 29,
+        "fga": 62,
+        "threePm": 11,
+        "threePa": 26,
+        "ftm": 16,
+        "fta": 19,
+        "fouls": 15,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.3,
+        "ppg": 21.3,
+        "rpg": 8,
+        "apg": 2,
+        "spg": 0.3,
+        "bpg": 0.5,
+        "topg": 2.8
+      },
+      "percentages": {
+        "fgPct": 46.8,
+        "threePct": 42.3,
+        "ftPct": 84.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-tailan",
+    "kind": "phase",
+    "playerId": "tailan",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "new-york-knicks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-3",
+      "src-s19-career-4",
+      "src-s19-career-5"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 4,
+        "gs": 4,
+        "minutes": 122,
+        "points": 67,
+        "rebounds": 10,
+        "assists": 19,
+        "steals": 2,
+        "blocks": 5,
+        "turnovers": 7,
+        "fgm": 19,
+        "fga": 36,
+        "threePm": 7,
+        "threePa": 17,
+        "ftm": 22,
+        "fta": 22,
+        "fouls": 12,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 30.5,
+        "ppg": 16.8,
+        "rpg": 2.5,
+        "apg": 4.7,
+        "spg": 0.5,
+        "bpg": 1.3,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 52.8,
+        "threePct": 41.2,
+        "ftPct": 100
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-dias",
+    "kind": "phase",
+    "playerId": "dias",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-6",
+      "src-s19-career-7",
+      "src-s19-career-8"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 20,
+        "gs": 20,
+        "minutes": 678,
+        "points": 520,
+        "rebounds": 38,
+        "assists": 164,
+        "steals": 30,
+        "blocks": 7,
+        "turnovers": 49,
+        "fgm": 172,
+        "fga": 354,
+        "threePm": 94,
+        "threePa": 215,
+        "ftm": 82,
+        "fta": 92,
+        "fouls": 68,
+        "doubleDoubles": 9,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33.9,
+        "ppg": 26,
+        "rpg": 1.9,
+        "apg": 8.2,
+        "spg": 1.5,
+        "bpg": 0.3,
+        "topg": 2.5
+      },
+      "percentages": {
+        "fgPct": 48.6,
+        "threePct": 43.7,
+        "ftPct": 89.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-guilherme",
+    "kind": "phase",
+    "playerId": "guilherme",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "dallas-mavericks",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-9",
+      "src-s19-career-10",
+      "src-s19-career-11"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 20,
+        "gs": 20,
+        "minutes": 720,
+        "points": 534,
+        "rebounds": 155,
+        "assists": 120,
+        "steals": 46,
+        "blocks": 28,
+        "turnovers": 42,
+        "fgm": 181,
+        "fga": 409,
+        "threePm": 66,
+        "threePa": 157,
+        "ftm": 106,
+        "fta": 132,
+        "fouls": 55,
+        "doubleDoubles": 5,
+        "tripleDoubles": 1
+      },
+      "averages": {
+        "mpg": 36,
+        "ppg": 26.7,
+        "rpg": 7.8,
+        "apg": 6,
+        "spg": 2.3,
+        "bpg": 1.4,
+        "topg": 2.1
+      },
+      "percentages": {
+        "fgPct": 44.3,
+        "threePct": 42,
+        "ftPct": 80.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-nando",
+    "kind": "phase",
+    "playerId": "nando",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-21",
+      "src-s19-career-22",
+      "src-s19-career-23"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 21,
+        "gs": 21,
+        "minutes": 638,
+        "points": 411,
+        "rebounds": 169,
+        "assists": 69,
+        "steals": 21,
+        "blocks": 31,
+        "turnovers": 34,
+        "fgm": 163,
+        "fga": 279,
+        "threePm": 1,
+        "threePa": 2,
+        "ftm": 84,
+        "fta": 97,
+        "fouls": 64,
+        "doubleDoubles": 7,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 30.4,
+        "ppg": 19.6,
+        "rpg": 8,
+        "apg": 3.3,
+        "spg": 1,
+        "bpg": 1.5,
+        "topg": 1.6
+      },
+      "percentages": {
+        "fgPct": 58.4,
+        "threePct": 50,
+        "ftPct": 86.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-fabio-carvalho",
+    "kind": "phase",
+    "playerId": "fabio-carvalho",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-24",
+      "src-s19-career-25",
+      "src-s19-career-26"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 21,
+        "gs": 21,
+        "minutes": 598,
+        "points": 270,
+        "rebounds": 169,
+        "assists": 15,
+        "steals": 12,
+        "blocks": 27,
+        "turnovers": 31,
+        "fgm": 110,
+        "fga": 200,
+        "threePm": 13,
+        "threePa": 36,
+        "ftm": 37,
+        "fta": 48,
+        "fouls": 57,
+        "doubleDoubles": 5,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.5,
+        "ppg": 12.9,
+        "rpg": 8,
+        "apg": 0.7,
+        "spg": 0.6,
+        "bpg": 1.3,
+        "topg": 1.5
+      },
+      "percentages": {
+        "fgPct": 55,
+        "threePct": 36.1,
+        "ftPct": 77.1
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "san-antonio-spurs",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-27",
+      "src-s19-career-28",
+      "src-s19-career-29"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 21,
+        "gs": 21,
+        "minutes": 635,
+        "points": 275,
+        "rebounds": 132,
+        "assists": 154,
+        "steals": 29,
+        "blocks": 23,
+        "turnovers": 41,
+        "fgm": 107,
+        "fga": 213,
+        "threePm": 2,
+        "threePa": 7,
+        "ftm": 59,
+        "fta": 77,
+        "fouls": 45,
+        "doubleDoubles": 6,
+        "tripleDoubles": 1
+      },
+      "averages": {
+        "mpg": 30.2,
+        "ppg": 13.1,
+        "rpg": 6.3,
+        "apg": 7.3,
+        "spg": 1.4,
+        "bpg": 1.1,
+        "topg": 2
+      },
+      "percentages": {
+        "fgPct": 50.2,
+        "threePct": 28.6,
+        "ftPct": 76.6
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-gam-mori",
+    "kind": "phase",
+    "playerId": "gam-mori",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-30",
+      "src-s19-career-31",
+      "src-s19-career-32"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 165,
+        "points": 91,
+        "rebounds": 35,
+        "assists": 42,
+        "steals": 3,
+        "blocks": 1,
+        "turnovers": 11,
+        "fgm": 37,
+        "fga": 80,
+        "threePm": 4,
+        "threePa": 13,
+        "ftm": 13,
+        "fta": 16,
+        "fouls": 11,
+        "doubleDoubles": 2,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 33,
+        "ppg": 18.2,
+        "rpg": 7,
+        "apg": 8.4,
+        "spg": 0.6,
+        "bpg": 0.2,
+        "topg": 2.2
+      },
+      "percentages": {
+        "fgPct": 46.2,
+        "threePct": 30.8,
+        "ftPct": 81.2
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  },
+  {
+    "id": "stat-s19-playoffs-abel",
+    "kind": "phase",
+    "playerId": "abel",
+    "seasonId": "season-019",
+    "phaseId": "playoffs",
+    "scope": "team",
+    "teamId": "minnesota-timberwolves",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s19-career-33",
+      "src-s19-career-34",
+      "src-s19-career-35"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 5,
+        "minutes": 144,
+        "points": 83,
+        "rebounds": 38,
+        "assists": 6,
+        "steals": 1,
+        "blocks": 1,
+        "turnovers": 5,
+        "fgm": 35,
+        "fga": 67,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 13,
+        "fta": 15,
+        "fouls": 15,
+        "doubleDoubles": 1,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 28.8,
+        "ppg": 16.6,
+        "rpg": 7.6,
+        "apg": 1.2,
+        "spg": 0.2,
+        "bpg": 0.2,
+        "topg": 1
+      },
+      "percentages": {
+        "fgPct": 52.2,
+        "threePct": 0,
+        "ftPct": 86.7
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    }
+  }
+]

@@ -1,0 +1,3 @@
+# Temporada 19 — 2023–2024
+
+80 capturas originais: 39 de carreira, 36 de rodadas e 5 de Extras. 13 registros regulares, 9 agregados de playoffs e 22 por rodada (18 observados em Per Game e 4 eliminados na primeira rodada com totais confirmados pela chave). Marco transferido de Utah para Denver. Marco, Cristiano Ronaldo, Russo e Medeiros não disputaram playoffs. Atlanta campeão por 4–1 sobre San Antonio. Minnesota e New York avançaram pelo play-in; classificação original preservada. Play-in não reconstruído. SHA-256 calculado sobre as capturas materializadas. Nenhum total de produção inventado a partir das médias arredondadas de rodadas; campos sem suporte no schema não incluídos.

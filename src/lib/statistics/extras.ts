@@ -45,7 +45,7 @@ export const seriesSchema = z
     if ((m.round === "nba-finals") !== (m.conference === "finals"))
       ctx.addIssue({ code: "custom", message: "Conferência incompatível com a rodada" });
   });
-export const extrasContentSchema = z
+const extrasContentSchemaWithPlayIn = z
   .object({
     logos: z
       .record(
@@ -140,6 +140,21 @@ export const extrasContentSchema = z
     if (data.playoffs?.champion && (!finals.length || finals[0].winner !== data.playoffs.champion))
       fail("Campeão diverge da final");
   });
+// An unscoped import must retain the conservative pre-play-in validation.
+export const extrasContentSchema = extrasContentSchemaWithPlayIn.superRefine((data, ctx) => {
+  for (const match of data.playoffs?.matches ?? []) {
+    if (match.conference === "finals") continue;
+    const rows = data.standings?.[match.conference];
+    for (const team of [match.homeTeam, match.awayTeam]) {
+      const standing = rows?.find((row) => row.team === team);
+      if (standing && standing.rank > 8)
+        ctx.addIssue({
+          code: "custom",
+          message: "Chave diverge dos classificados: " + team,
+        });
+    }
+  }
+});
 export const seasonExtrasSchema = z
   .object({
     id: identifierSchema,
@@ -149,7 +164,7 @@ export const seasonExtrasSchema = z
       .array(identifierSchema)
       .min(1)
       .refine((ids) => new Set(ids).size === ids.length),
-    data: extrasContentSchema,
+    data: extrasContentSchemaWithPlayIn,
   })
   .strict()
   .superRefine((extra, ctx) => {
