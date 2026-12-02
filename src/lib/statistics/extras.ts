@@ -117,7 +117,8 @@ export const extrasContentSchema = z
           const rows =
             match.conference === "finals" ? undefined : data.standings?.[match.conference];
           const standing = rows?.find((r) => r.team === team);
-          if (standing && standing.rank > 8) fail("Chave diverge dos classificados: " + team);
+          // In the play-in era, seeds may differ from regular-season ranks 7–10.
+          if (standing && standing.rank > 10) fail("Chave diverge dos classificados: " + team);
           if (rows && rows.length === 15 && !standing)
             fail("Equipe ausente da conferência: " + team);
           const previous = matches.filter(
@@ -150,5 +151,40 @@ export const seasonExtrasSchema = z
       .refine((ids) => new Set(ids).size === ids.length),
     data: extrasContentSchema,
   })
-  .strict();
+  .strict()
+  .superRefine((extra, ctx) => {
+    // The simulated league introduced the play-in in season 016 (2020–21).
+    // Before then, only the top eight in each conference could qualify.
+    const maxRank = Number(extra.seasonId.slice(7)) >= 16 ? 10 : 8;
+    for (const match of extra.data.playoffs?.matches ?? []) {
+      if (match.conference === "finals") continue;
+      const rows = extra.data.standings?.[match.conference];
+      for (const team of [match.homeTeam, match.awayTeam]) {
+        const standing = rows?.find((row) => row.team === team);
+        if (standing && standing.rank > maxRank)
+          ctx.addIssue({
+            code: "custom",
+            path: ["data"],
+            message: "Chave diverge dos classificados: " + team,
+          });
+      }
+    }
+    for (const conference of ["west", "east"] as const) {
+      const rows = extra.data.standings?.[conference];
+      const firstRound = extra.data.playoffs?.matches.filter(
+        (match) => match.conference === conference && match.round === "first-round",
+      );
+      if (rows?.length !== 15 || firstRound?.length !== 4) continue;
+      const qualified = new Set(firstRound.flatMap((match) => [match.homeTeam, match.awayTeam]));
+      const automaticRank = maxRank === 10 ? 6 : 8;
+      for (const row of rows.filter((row) => row.rank <= automaticRank)) {
+        if (!qualified.has(row.team))
+          ctx.addIssue({
+            code: "custom",
+            path: ["data"],
+            message: "Classificado direto ausente da chave: " + row.team,
+          });
+      }
+    }
+  });
 export type ExtrasContent = z.infer<typeof extrasContentSchema>;

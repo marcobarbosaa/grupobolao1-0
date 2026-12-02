@@ -1,0 +1,3 @@
+# Temporada 17 — 2021–2022
+
+96 capturas originais: 39 de carreira, 52 de rodadas e 5 de Extras. 13 registros regulares, 10 agregados de playoffs e 28 por rodada (26 observados em Per Game, 2 agregados de eliminados na primeira rodada confirmados pela chave). Abel transferido para Minnesota e Fábio Carvalho (Binho) para Cleveland; Marco permaneceu no Utah. Cerrote, Medeiros e Binho não disputaram os playoffs. New York campeão por 4–1 sobre Dallas. Classificação regular preservada: Detroit foi 9º no Leste e consta classificado no jogo. Play-in não reconstruído. SHA-256 calculado sobre as capturas materializadas. Não foram inventados totais de produção para rodadas nem resultados jogo a jogo.

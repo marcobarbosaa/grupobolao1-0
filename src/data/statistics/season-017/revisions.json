@@ -1,0 +1,656 @@
+[
+  {
+    "id": "rev-stat-s17-regular-marco-barbosa-r1",
+    "recordId": "stat-s17-regular-marco-barbosa",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-0",
+      "src-s17-career-1",
+      "src-s17-career-2"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-jonas-r1",
+    "recordId": "stat-s17-regular-jonas",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-3",
+      "src-s17-career-4",
+      "src-s17-career-5"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-tailan-r1",
+    "recordId": "stat-s17-regular-tailan",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-6",
+      "src-s17-career-7",
+      "src-s17-career-8"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-dias-r1",
+    "recordId": "stat-s17-regular-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-9",
+      "src-s17-career-10",
+      "src-s17-career-11"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-guilherme-r1",
+    "recordId": "stat-s17-regular-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-12",
+      "src-s17-career-13",
+      "src-s17-career-14"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-cristiano-ronaldo-r1",
+    "recordId": "stat-s17-regular-cristiano-ronaldo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-15",
+      "src-s17-career-16",
+      "src-s17-career-17"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-russo-r1",
+    "recordId": "stat-s17-regular-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-18",
+      "src-s17-career-19",
+      "src-s17-career-20"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-nando-r1",
+    "recordId": "stat-s17-regular-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-21",
+      "src-s17-career-22",
+      "src-s17-career-23"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-enzo-r1",
+    "recordId": "stat-s17-regular-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-24",
+      "src-s17-career-25",
+      "src-s17-career-26"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-gam-mori-r1",
+    "recordId": "stat-s17-regular-gam-mori",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-27",
+      "src-s17-career-28",
+      "src-s17-career-29"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-abel-r1",
+    "recordId": "stat-s17-regular-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-30",
+      "src-s17-career-31",
+      "src-s17-career-32"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-matheus-medeiros-r1",
+    "recordId": "stat-s17-regular-matheus-medeiros",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-33",
+      "src-s17-career-34",
+      "src-s17-career-35"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-regular-fabio-carvalho-r1",
+    "recordId": "stat-s17-regular-fabio-carvalho",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-36",
+      "src-s17-career-37",
+      "src-s17-career-38"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-marco-barbosa-r1",
+    "recordId": "stat-s17-playoffs-marco-barbosa",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-0",
+      "src-s17-career-1",
+      "src-s17-career-2"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-jonas-r1",
+    "recordId": "stat-s17-playoffs-jonas",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-3",
+      "src-s17-career-4",
+      "src-s17-career-5"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-tailan-r1",
+    "recordId": "stat-s17-playoffs-tailan",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-6",
+      "src-s17-career-7",
+      "src-s17-career-8"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-dias-r1",
+    "recordId": "stat-s17-playoffs-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-9",
+      "src-s17-career-10",
+      "src-s17-career-11"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-guilherme-r1",
+    "recordId": "stat-s17-playoffs-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-12",
+      "src-s17-career-13",
+      "src-s17-career-14"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-russo-r1",
+    "recordId": "stat-s17-playoffs-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-18",
+      "src-s17-career-19",
+      "src-s17-career-20"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-nando-r1",
+    "recordId": "stat-s17-playoffs-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-21",
+      "src-s17-career-22",
+      "src-s17-career-23"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-enzo-r1",
+    "recordId": "stat-s17-playoffs-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-24",
+      "src-s17-career-25",
+      "src-s17-career-26"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-gam-mori-r1",
+    "recordId": "stat-s17-playoffs-gam-mori",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-27",
+      "src-s17-career-28",
+      "src-s17-career-29"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-playoffs-abel-r1",
+    "recordId": "stat-s17-playoffs-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-30",
+      "src-s17-career-31",
+      "src-s17-career-32"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-jonas-r1",
+    "recordId": "stat-s17-first-round-jonas",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-0",
+      "src-s17-round-3"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-tailan-r1",
+    "recordId": "stat-s17-first-round-tailan",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-1",
+      "src-s17-round-2"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-jonas-r1",
+    "recordId": "stat-s17-quarterfinals-jonas",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-6",
+      "src-s17-round-5"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-tailan-r1",
+    "recordId": "stat-s17-quarterfinals-tailan",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-7",
+      "src-s17-round-4"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-conference-finals-jonas-r1",
+    "recordId": "stat-s17-conference-finals-jonas",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-8",
+      "src-s17-round-11"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-conference-finals-tailan-r1",
+    "recordId": "stat-s17-conference-finals-tailan",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-9",
+      "src-s17-round-10"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-nba-finals-jonas-r1",
+    "recordId": "stat-s17-nba-finals-jonas",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-15",
+      "src-s17-round-12"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-nba-finals-tailan-r1",
+    "recordId": "stat-s17-nba-finals-tailan",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-14",
+      "src-s17-round-13"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-dias-r1",
+    "recordId": "stat-s17-first-round-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-17",
+      "src-s17-round-18"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-guilherme-r1",
+    "recordId": "stat-s17-first-round-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-16",
+      "src-s17-round-19"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-dias-r1",
+    "recordId": "stat-s17-quarterfinals-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-22",
+      "src-s17-round-21"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-guilherme-r1",
+    "recordId": "stat-s17-quarterfinals-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-23",
+      "src-s17-round-20"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-conference-finals-dias-r1",
+    "recordId": "stat-s17-conference-finals-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-25",
+      "src-s17-round-26"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-conference-finals-guilherme-r1",
+    "recordId": "stat-s17-conference-finals-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-24",
+      "src-s17-round-27"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-nba-finals-dias-r1",
+    "recordId": "stat-s17-nba-finals-dias",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-31",
+      "src-s17-round-28"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-nba-finals-guilherme-r1",
+    "recordId": "stat-s17-nba-finals-guilherme",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-30",
+      "src-s17-round-29"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-nando-r1",
+    "recordId": "stat-s17-first-round-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-32",
+      "src-s17-round-35"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-enzo-r1",
+    "recordId": "stat-s17-first-round-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-33",
+      "src-s17-round-34"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-nando-r1",
+    "recordId": "stat-s17-quarterfinals-nando",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-38",
+      "src-s17-round-37"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-enzo-r1",
+    "recordId": "stat-s17-quarterfinals-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-39",
+      "src-s17-round-36"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-gam-mori-r1",
+    "recordId": "stat-s17-first-round-gam-mori",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-40",
+      "src-s17-round-43"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-abel-r1",
+    "recordId": "stat-s17-first-round-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-41",
+      "src-s17-round-42"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-gam-mori-r1",
+    "recordId": "stat-s17-quarterfinals-gam-mori",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-47",
+      "src-s17-round-44"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-quarterfinals-abel-r1",
+    "recordId": "stat-s17-quarterfinals-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-46",
+      "src-s17-round-45"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-conference-finals-gam-mori-r1",
+    "recordId": "stat-s17-conference-finals-gam-mori",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-48",
+      "src-s17-round-51"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-conference-finals-abel-r1",
+    "recordId": "stat-s17-conference-finals-abel",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-round-49",
+      "src-s17-round-50"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-marco-barbosa-r1",
+    "recordId": "stat-s17-first-round-marco-barbosa",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-0",
+      "src-s17-career-1",
+      "src-s17-career-2",
+      "src-s17-extra-0"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-stat-s17-first-round-russo-r1",
+    "recordId": "stat-s17-first-round-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-career-18",
+      "src-s17-career-19",
+      "src-s17-career-20",
+      "src-s17-extra-0"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  },
+  {
+    "id": "rev-extras-s017-r1",
+    "recordId": "extras-s017",
+    "recordKind": "extras",
+    "revision": 1,
+    "sourceIds": [
+      "src-s17-extra-0",
+      "src-s17-extra-1",
+      "src-s17-extra-2",
+      "src-s17-extra-3",
+      "src-s17-extra-4"
+    ],
+    "batchId": "batch-s17-full-season",
+    "createdAt": "2026-12-02T12:41:55.173Z"
+  }
+]
