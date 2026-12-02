@@ -1,0 +1,3 @@
+# Temporada 16 — 2020–2021
+
+82 capturas originais: 39 de carreira, 38 de rodadas e 5 de Extras. 13 registros regulares, 10 agregados de playoffs, 19 rodadas com telas Per Game e 3 primeiras rodadas deduzidas da eliminação comprovada na chave. Guilherme não jogou as finais (14 partidas integralmente cobertas nas fases anteriores; lesão indicada na captura). Medeiros, Binho e Marco ficaram fora dos playoffs. Detroit campeão por 4–2 sobre Dallas. Play-in não reconstruído; chave de playoffs preserva os seeds reais do jogo. Nenhum total de produção inferido a partir de médias arredondadas. Campos não suportados pelo schema atual não foram incluídos no catálogo. SHA-256 das capturas materializadas; originais mantidos no Drive.
