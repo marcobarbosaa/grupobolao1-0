@@ -1,0 +1,26 @@
+[
+  {
+    "id": "batch-s22-full-season",
+    "sourceIds": [
+      "src-s22-career-0",
+      "src-s22-career-1",
+      "src-s22-career-2",
+      "src-s22-career-3",
+      "src-s22-career-4",
+      "src-s22-career-5",
+      "src-s22-round-0",
+      "src-s22-round-1",
+      "src-s22-round-2",
+      "src-s22-round-3",
+      "src-s22-extra-0",
+      "src-s22-extra-1",
+      "src-s22-extra-2",
+      "src-s22-extra-3",
+      "src-s22-extra-4"
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T14:05:33.521Z",
+    "approvedAt": "2026-12-02T14:05:33.521Z",
+    "approvedBy": "Marco Barbosa — autorização de importação por temporada"
+  }
+]

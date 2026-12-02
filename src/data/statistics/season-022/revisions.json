@@ -1,0 +1,107 @@
+[
+  {
+    "id": "rev-stat-s22-regular-enzo-r1",
+    "recordId": "stat-s22-regular-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-career-0",
+      "src-s22-career-1",
+      "src-s22-career-2"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  },
+  {
+    "id": "rev-stat-s22-regular-russo-r1",
+    "recordId": "stat-s22-regular-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-career-3",
+      "src-s22-career-4",
+      "src-s22-career-5"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  },
+  {
+    "id": "rev-stat-s22-playoffs-enzo-r1",
+    "recordId": "stat-s22-playoffs-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-career-0",
+      "src-s22-career-1",
+      "src-s22-career-2"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  },
+  {
+    "id": "rev-stat-s22-playoffs-russo-r1",
+    "recordId": "stat-s22-playoffs-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-career-3",
+      "src-s22-career-4",
+      "src-s22-career-5"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  },
+  {
+    "id": "rev-stat-s22-first-round-enzo-r1",
+    "recordId": "stat-s22-first-round-enzo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-career-0",
+      "src-s22-career-1",
+      "src-s22-career-2",
+      "src-s22-extra-0"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  },
+  {
+    "id": "rev-stat-s22-first-round-russo-r1",
+    "recordId": "stat-s22-first-round-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-round-0",
+      "src-s22-round-1"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  },
+  {
+    "id": "rev-stat-s22-quarterfinals-russo-r1",
+    "recordId": "stat-s22-quarterfinals-russo",
+    "recordKind": "phase",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-round-2",
+      "src-s22-round-3"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  },
+  {
+    "id": "rev-extras-s022-r1",
+    "recordId": "extras-s022",
+    "recordKind": "extras",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-extra-0",
+      "src-s22-extra-1",
+      "src-s22-extra-2",
+      "src-s22-extra-3",
+      "src-s22-extra-4"
+    ],
+    "batchId": "batch-s22-full-season",
+    "createdAt": "2026-12-02T14:05:33.521Z"
+  }
+]

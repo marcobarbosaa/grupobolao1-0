@@ -1,0 +1,190 @@
+[
+  {
+    "id": "stat-s22-first-round-enzo",
+    "kind": "phase",
+    "playerId": "enzo",
+    "seasonId": "season-022",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "los-angeles-clippers",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-career-0",
+      "src-s22-career-1",
+      "src-s22-career-2",
+      "src-s22-extra-0"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 1,
+        "gs": 0,
+        "minutes": 1,
+        "points": 0,
+        "rebounds": 0,
+        "assists": 0,
+        "steals": 0,
+        "blocks": 0,
+        "turnovers": 0,
+        "fgm": 0,
+        "fga": 0,
+        "threePm": 0,
+        "threePa": 0,
+        "ftm": 0,
+        "fta": 0,
+        "fouls": 0,
+        "doubleDoubles": 0,
+        "tripleDoubles": 0
+      },
+      "averages": {
+        "mpg": 1,
+        "ppg": 0,
+        "rpg": 0,
+        "apg": 0,
+        "spg": 0,
+        "bpg": 0,
+        "topg": 0
+      },
+      "percentages": {
+        "fgPct": 0,
+        "threePct": 0,
+        "ftPct": 0
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s22-career-0",
+        "src-s22-career-1",
+        "src-s22-career-2",
+        "src-s22-extra-0"
+      ],
+      "expectedGames": 1,
+      "note": "Eliminado na primeira rodada; um jogo e um minuto de participação confirmados pelo agregado dos playoffs e pela chave."
+    }
+  },
+  {
+    "id": "stat-s22-first-round-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-022",
+    "phaseId": "first-round",
+    "scope": "team",
+    "teamId": "miami-heat",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-round-0",
+      "src-s22-round-1"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 7,
+        "gs": 0
+      },
+      "averages": {
+        "mpg": 23.7,
+        "ppg": 18,
+        "rpg": 0,
+        "apg": 4.9,
+        "spg": 0.9,
+        "bpg": 0.1,
+        "topg": 1.7
+      },
+      "percentages": {
+        "fgPct": 45.2,
+        "threePct": 48.6,
+        "ftPct": 83.3
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s22-round-0",
+        "src-s22-round-1"
+      ],
+      "expectedGames": 7,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  },
+  {
+    "id": "stat-s22-quarterfinals-russo",
+    "kind": "phase",
+    "playerId": "russo",
+    "seasonId": "season-022",
+    "phaseId": "quarterfinals",
+    "scope": "team",
+    "teamId": "miami-heat",
+    "availability": "available",
+    "revision": 1,
+    "sourceIds": [
+      "src-s22-round-2",
+      "src-s22-round-3"
+    ],
+    "stats": {
+      "totals": {
+        "gp": 5,
+        "gs": 0
+      },
+      "averages": {
+        "mpg": 23.4,
+        "ppg": 17.6,
+        "rpg": 0.2,
+        "apg": 4.8,
+        "spg": 0.8,
+        "bpg": 0.4,
+        "topg": 1.8
+      },
+      "percentages": {
+        "fgPct": 43.8,
+        "threePct": 52,
+        "ftPct": 90.5
+      }
+    },
+    "displayPrecision": {
+      "mpg": 1,
+      "ppg": 1,
+      "rpg": 1,
+      "apg": 1,
+      "spg": 1,
+      "bpg": 1,
+      "topg": 1,
+      "fgPct": 1,
+      "threePct": 1,
+      "ftPct": 1
+    },
+    "coverage": {
+      "status": "complete",
+      "sourceIds": [
+        "src-s22-round-2",
+        "src-s22-round-3"
+      ],
+      "expectedGames": 5,
+      "note": "Capturas Per Game; totais de produção não inferidos."
+    }
+  }
+]

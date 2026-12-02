@@ -1,0 +1,3 @@
+# Temporada 22 — 2026–2027
+
+15 capturas originais: 6 de carreira, 4 de rodadas, 5 de Extras. Dois jogadores com fontes: Enzo (Los Angeles Clippers) e Russo (Miami Heat). Os outros 11 não têm capturas individuais na pasta; motivo não confirmado. Enzo jogou um minuto em uma partida dos playoffs; eliminação na primeira rodada confirmada pela chave. Russo jogou sete partidas na primeira rodada e cinco na segunda. Phoenix campeão por 4–2 sobre Boston. Classificação original preservada. SHA-256 calculado sobre as capturas materializadas. Nenhum total de produção inferido de médias arredondadas. Métricas sem suporte no schema não incluídas. As 22 temporadas de 2005–06 a 2026–27 estão catalogadas no manifesto; lacunas históricas permanecem possíveis.
