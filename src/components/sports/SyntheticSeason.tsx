@@ -7,6 +7,7 @@ import "./SyntheticSeason.css";
 
 const mobileTeamNames: Record<string, string> = {
   ATL: "Hawks",
+  BKN: "Nets",
   BOS: "Celtics",
   CHA: "Bobcats",
   CHI: "Bulls",
@@ -26,6 +27,7 @@ const mobileTeamNames: Record<string, string> = {
   NJN: "Nets",
   NO: "Hornets",
   NY: "Knicks",
+  OKC: "Thunder",
   ORL: "Magic",
   PHI: "76ers",
   PHX: "Suns",
@@ -226,6 +228,14 @@ export default function SyntheticSeason({
           Os registros divisionais publicados da Southwest somam 38–42, mas o calendário exige
           40–40. Os dados originais foram preservados; resultados divisionais dessa divisão não
           foram usados como restrição.
+        </p>
+      )}
+
+      {reconstruction.seasonId === "season-013" && (
+        <p className="synthetic-season-note">
+          Os registros de conferência publicados somam 393–387 no Oeste e 392–388 no Leste, mas o
+          calendário exige 390–390. Os dados originais foram preservados; nas partidas sintéticas,
+          três equipes do Oeste e duas do Leste têm uma vitória de conferência a menos.
         </p>
       )}
 

@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.1",
   "seasonId": "season-002",
-  "reconstructionId": "lv-751d3c695b125c6e",
+  "reconstructionId": "lv-3e48e45d5afab0b3",
   "algorithmVersion": "liga-viva-milp-1.1.0",
   "seed": "stage-2-pilot-2026",
   "provenance": "synthetic-constrained",
-  "generatedAt": "2026-11-18T18:55:09.236Z",
-  "inputHash": "717959e3832cdc6e763e26c40ff6b13aa8b8f18027ced7976998a45b85f07830",
+  "generatedAt": "2026-12-07T17:45:43.363Z",
+  "inputHash": "609ec5ced04ecaa269d67c485c05a19bcd8f14edd69ff5fb730ab739a47f4728",
   "rules": {
     "version": "season-002-synthetic-rules-1.0.0",
     "provenance": "synthetic-constrained",
@@ -20985,7 +20985,7 @@
   },
   "validation": {
     "status": "validated",
-    "checkedAt": "2026-11-18T18:55:09.236Z",
+    "checkedAt": "2026-12-07T17:45:43.363Z",
     "rankingCriterion": "observed-order-preserved-not-derived",
     "errors": []
   }

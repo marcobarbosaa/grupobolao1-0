@@ -16,13 +16,21 @@ const supportedSeasonIds: readonly string[] = [
   "season-010",
   "season-011",
   "season-012",
+  "season-013",
 ];
-const extrasSnapshotSeasonIds = ["season-009", "season-010", "season-011", "season-012"];
+const extrasSnapshotSeasonIds = [
+  "season-009",
+  "season-010",
+  "season-011",
+  "season-012",
+  "season-013",
+];
 const fallbackSeasonLabels: Record<string, string> = {
   "season-009": "2013–14 · Temporada 09",
   "season-010": "2014–15 · Temporada 10",
   "season-011": "2015–16 · Temporada 11",
   "season-012": "2016–17 · Temporada 12",
+  "season-013": "2017–18 · Temporada 13",
 };
 
 function parseRecord(value: unknown, teamId: string, field: string): RecordTarget {

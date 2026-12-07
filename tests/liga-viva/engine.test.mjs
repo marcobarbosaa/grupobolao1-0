@@ -272,6 +272,32 @@ test("season-011 preserves the Southwest source mismatch and reports partial div
   assert.deepEqual(result.report.totals, { teams: 30, games: 1230, wins: 1230, losses: 1230 });
 });
 
+test("season-013 absorbs the conference record gap with one win per deviating team", async () => {
+  const season = await loadPilotSeason("season-013");
+  const result = await reconstructSeason({
+    ...season,
+    seed: "season-013-regression-test",
+    generatedAt: fixedTime,
+  });
+  const conference = new Map(season.target.teams.map((team) => [team.teamId, team.conference]));
+  const gaps = { west: 0, east: 0 };
+  for (const team of season.target.teams) {
+    const wins = result.reconstruction.games.filter(
+      (game) =>
+        game.winner === team.teamId &&
+        conference.get(game.homeTeam) === conference.get(game.awayTeam),
+    ).length;
+    const gap = team.conferenceRecord.wins - wins;
+    assert.ok(gap === 0 || gap === 1, `${team.teamId}: gap ${gap}`);
+    gaps[team.conference] += gap;
+  }
+
+  assert.deepEqual(gaps, { west: 3, east: 2 });
+  assert.equal(result.report.valid, true, result.report.errors.join("\n"));
+  assert.equal(result.report.coverage.conference, false);
+  assert.equal(result.report.coverage.division, true);
+});
+
 test("season-012 reconstructs standings directly from its audited extras snapshot", async () => {
   const season = await loadPilotSeason("season-012");
   const result = await reconstructSeason({

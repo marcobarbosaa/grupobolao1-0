@@ -15,6 +15,7 @@ import history009 from "../../data/statistics/season-009/teamHistory.json";
 import history010 from "../../data/statistics/season-010/teamHistory.json";
 import history011 from "../../data/statistics/season-011/teamHistory.json";
 import history012 from "../../data/statistics/season-012/teamHistory.json";
+import history013 from "../../data/statistics/season-013/teamHistory.json";
 import archive from "../../data/statistics/season-extras.json";
 import reconstructionData002 from "../../data/liga-viva/reconstructions/season-002-seed-pilot.json";
 import reconstructionData003 from "../../data/liga-viva/reconstructions/season-003-seed-pilot.json";
@@ -27,6 +28,7 @@ import reconstructionData009 from "../../data/liga-viva/reconstructions/season-0
 import reconstructionData010 from "../../data/liga-viva/reconstructions/season-010-seed-pilot.json";
 import reconstructionData011 from "../../data/liga-viva/reconstructions/season-011-seed-pilot.json";
 import reconstructionData012 from "../../data/liga-viva/reconstructions/season-012-seed-pilot.json";
+import reconstructionData013 from "../../data/liga-viva/reconstructions/season-013-seed-pilot.json";
 import historicalLogoData from "../../data/statistics/historical-logos.json";
 import details2006 from "../../data/statistics/season-002/standings-details.json";
 import details2007 from "../../data/statistics/season-003/standings-details.json";
@@ -104,6 +106,7 @@ const reconstructions: Record<string, Reconstruction> = {
   "season-010": reconstructionData010 as unknown as Reconstruction,
   "season-011": reconstructionData011 as unknown as Reconstruction,
   "season-012": reconstructionData012 as unknown as Reconstruction,
+  "season-013": reconstructionData013 as unknown as Reconstruction,
 };
 
 // Historical affiliation is season-scoped; never infer it from a player's current uniform.
@@ -120,6 +123,7 @@ const histories: Record<string, { playerId: string; teamId: string }[]> = {
   "season-010": history010,
   "season-011": history011,
   "season-012": history012,
+  "season-013": history013,
 };
 const historicalTeamCodes: Record<string, string> = {
   "new-orleans-hornets": "NO",

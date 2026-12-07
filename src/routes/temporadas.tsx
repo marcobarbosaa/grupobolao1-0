@@ -40,7 +40,8 @@ export const Route = createFileRoute("/temporadas")({
         season !== "season-009" &&
         season !== "season-010" &&
         season !== "season-011" &&
-        season !== "season-012"
+        season !== "season-012" &&
+        season !== "season-013"
           ? undefined
           : requestedView,
       conference:
