@@ -26,6 +26,7 @@ Cada partida gerada recebe `provenance: synthetic-constrained`; os placares gera
 - `src/data/liga-viva/rules/season-011.json` e `src/data/liga-viva/reconstructions/season-011-seed-pilot.json`: reconstrução sintética da temporada local 2015–16, com cobertura divisional parcial explicitada.
 - `src/data/liga-viva/rules/season-012.json` e `src/data/liga-viva/reconstructions/season-012-seed-pilot.json`: reconstrução sintética condicionada aos Extras auditados da temporada local 2016–17.
 - `src/data/liga-viva/rules/season-013.json` e `src/data/liga-viva/reconstructions/season-013-seed-pilot.json`: reconstrução sintética da temporada local 2017–18, a partir da revisão 2 dos Extras (classificação corrigida contra as capturas).
+- `src/data/liga-viva/rules/season-0NN.json` e `src/data/liga-viva/reconstructions/season-0NN-seed-pilot.json` (014–022): reconstruções sintéticas das temporadas locais 2018–19 a 2026–27, a partir dos Extras, sem exceções de cobertura.
 
 ## Algoritmo
 
@@ -152,6 +153,15 @@ npm run liga-viva:generate-season -- season-010 season-010-stage-10-2026
 npm run liga-viva:generate-season -- season-011 season-011-stage-11-2026
 npm run liga-viva:generate-season -- season-012 season-012-stage-12-2026
 npm run liga-viva:generate-season -- season-013 season-013-stage-13-2026
+npm run liga-viva:generate-season -- season-014 season-014-stage-14-2026
+npm run liga-viva:generate-season -- season-015 season-015-stage-15-2026
+npm run liga-viva:generate-season -- season-016 season-016-stage-16-2026
+npm run liga-viva:generate-season -- season-017 season-017-stage-17-2026
+npm run liga-viva:generate-season -- season-018 season-018-stage-18-2026
+npm run liga-viva:generate-season -- season-019 season-019-stage-19-2026
+npm run liga-viva:generate-season -- season-020 season-020-stage-20-2026
+npm run liga-viva:generate-season -- season-021 season-021-stage-21-2026
+npm run liga-viva:generate-season -- season-022 season-022-stage-22-2026
 npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-002-seed-pilot.json
 npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-003-seed-pilot.json
 npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-004-seed-pilot.json
@@ -164,6 +174,15 @@ npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-010-seed
 npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-011-seed-pilot.json
 npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-012-seed-pilot.json
 npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-013-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-014-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-015-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-016-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-017-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-018-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-019-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-020-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-021-seed-pilot.json
+npm run liga-viva:validate -- src/data/liga-viva/reconstructions/season-022-seed-pilot.json
 npm run liga-viva:test
 npx tsc --noEmit --target ES2022 --module NodeNext --moduleResolution NodeNext --allowImportingTsExtensions --strict --skipLibCheck src/lib/liga-viva/types.ts src/lib/liga-viva/validate.ts src/lib/liga-viva/engine.ts scripts/liga-viva/pilot.ts scripts/liga-viva/cli.ts
 ```

@@ -16,6 +16,15 @@ import history010 from "../../data/statistics/season-010/teamHistory.json";
 import history011 from "../../data/statistics/season-011/teamHistory.json";
 import history012 from "../../data/statistics/season-012/teamHistory.json";
 import history013 from "../../data/statistics/season-013/teamHistory.json";
+import history014 from "../../data/statistics/season-014/teamHistory.json";
+import history015 from "../../data/statistics/season-015/teamHistory.json";
+import history016 from "../../data/statistics/season-016/teamHistory.json";
+import history017 from "../../data/statistics/season-017/teamHistory.json";
+import history018 from "../../data/statistics/season-018/teamHistory.json";
+import history019 from "../../data/statistics/season-019/teamHistory.json";
+import history020 from "../../data/statistics/season-020/teamHistory.json";
+import history021 from "../../data/statistics/season-021/teamHistory.json";
+import history022 from "../../data/statistics/season-022/teamHistory.json";
 import archive from "../../data/statistics/season-extras.json";
 import reconstructionData002 from "../../data/liga-viva/reconstructions/season-002-seed-pilot.json";
 import reconstructionData003 from "../../data/liga-viva/reconstructions/season-003-seed-pilot.json";
@@ -29,6 +38,15 @@ import reconstructionData010 from "../../data/liga-viva/reconstructions/season-0
 import reconstructionData011 from "../../data/liga-viva/reconstructions/season-011-seed-pilot.json";
 import reconstructionData012 from "../../data/liga-viva/reconstructions/season-012-seed-pilot.json";
 import reconstructionData013 from "../../data/liga-viva/reconstructions/season-013-seed-pilot.json";
+import reconstructionData014 from "../../data/liga-viva/reconstructions/season-014-seed-pilot.json";
+import reconstructionData015 from "../../data/liga-viva/reconstructions/season-015-seed-pilot.json";
+import reconstructionData016 from "../../data/liga-viva/reconstructions/season-016-seed-pilot.json";
+import reconstructionData017 from "../../data/liga-viva/reconstructions/season-017-seed-pilot.json";
+import reconstructionData018 from "../../data/liga-viva/reconstructions/season-018-seed-pilot.json";
+import reconstructionData019 from "../../data/liga-viva/reconstructions/season-019-seed-pilot.json";
+import reconstructionData020 from "../../data/liga-viva/reconstructions/season-020-seed-pilot.json";
+import reconstructionData021 from "../../data/liga-viva/reconstructions/season-021-seed-pilot.json";
+import reconstructionData022 from "../../data/liga-viva/reconstructions/season-022-seed-pilot.json";
 import historicalLogoData from "../../data/statistics/historical-logos.json";
 import details2006 from "../../data/statistics/season-002/standings-details.json";
 import details2007 from "../../data/statistics/season-003/standings-details.json";
@@ -107,6 +125,15 @@ const reconstructions: Record<string, Reconstruction> = {
   "season-011": reconstructionData011 as unknown as Reconstruction,
   "season-012": reconstructionData012 as unknown as Reconstruction,
   "season-013": reconstructionData013 as unknown as Reconstruction,
+  "season-014": reconstructionData014 as unknown as Reconstruction,
+  "season-015": reconstructionData015 as unknown as Reconstruction,
+  "season-016": reconstructionData016 as unknown as Reconstruction,
+  "season-017": reconstructionData017 as unknown as Reconstruction,
+  "season-018": reconstructionData018 as unknown as Reconstruction,
+  "season-019": reconstructionData019 as unknown as Reconstruction,
+  "season-020": reconstructionData020 as unknown as Reconstruction,
+  "season-021": reconstructionData021 as unknown as Reconstruction,
+  "season-022": reconstructionData022 as unknown as Reconstruction,
 };
 
 // Historical affiliation is season-scoped; never infer it from a player's current uniform.
@@ -124,6 +151,15 @@ const histories: Record<string, { playerId: string; teamId: string }[]> = {
   "season-011": history011,
   "season-012": history012,
   "season-013": history013,
+  "season-014": history014,
+  "season-015": history015,
+  "season-016": history016,
+  "season-017": history017,
+  "season-018": history018,
+  "season-019": history019,
+  "season-020": history020,
+  "season-021": history021,
+  "season-022": history022,
 };
 const historicalTeamCodes: Record<string, string> = {
   "new-orleans-hornets": "NO",

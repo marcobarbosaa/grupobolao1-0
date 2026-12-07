@@ -17,6 +17,15 @@ const supportedSeasonIds: readonly string[] = [
   "season-011",
   "season-012",
   "season-013",
+  "season-014",
+  "season-015",
+  "season-016",
+  "season-017",
+  "season-018",
+  "season-019",
+  "season-020",
+  "season-021",
+  "season-022",
 ];
 const extrasSnapshotSeasonIds = [
   "season-009",
@@ -24,6 +33,15 @@ const extrasSnapshotSeasonIds = [
   "season-011",
   "season-012",
   "season-013",
+  "season-014",
+  "season-015",
+  "season-016",
+  "season-017",
+  "season-018",
+  "season-019",
+  "season-020",
+  "season-021",
+  "season-022",
 ];
 const fallbackSeasonLabels: Record<string, string> = {
   "season-009": "2013–14 · Temporada 09",
@@ -31,6 +49,15 @@ const fallbackSeasonLabels: Record<string, string> = {
   "season-011": "2015–16 · Temporada 11",
   "season-012": "2016–17 · Temporada 12",
   "season-013": "2017–18 · Temporada 13",
+  "season-014": "2018–19 · Temporada 14",
+  "season-015": "2019–20 · Temporada 15",
+  "season-016": "2020–21 · Temporada 16",
+  "season-017": "2021–22 · Temporada 17",
+  "season-018": "2022–23 · Temporada 18",
+  "season-019": "2023–24 · Temporada 19",
+  "season-020": "2024–25 · Temporada 20",
+  "season-021": "2025–26 · Temporada 21",
+  "season-022": "2026–27 · Temporada 22",
 };
 
 function parseRecord(value: unknown, teamId: string, field: string): RecordTarget {

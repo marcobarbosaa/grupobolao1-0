@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { loadPilotSeason } from "../../scripts/liga-viva/pilot.ts";
 import {
   reconstructSeason,
@@ -621,4 +622,24 @@ test("validator checks the source hash and calendar dates", () => {
       error.includes("date"),
     ),
   );
+});
+
+test("seasons 014-022 stored reconstructions match their published standings", async () => {
+  for (let edition = 14; edition <= 22; edition += 1) {
+    const seasonId = `season-0${edition}`;
+    const stored = JSON.parse(
+      await readFile(
+        new URL(
+          `../../src/data/liga-viva/reconstructions/${seasonId}-seed-pilot.json`,
+          import.meta.url,
+        ),
+        "utf8",
+      ),
+    );
+    const { target, inputHash } = await loadPilotSeason(seasonId);
+    const report = validateReconstruction(target, stored, inputHash);
+    assert.equal(report.valid, true, `${seasonId}: ${report.errors.join("\n")}`);
+    assert.equal(report.coverage.conference, true, seasonId);
+    assert.equal(report.coverage.division, true, seasonId);
+  }
 });
