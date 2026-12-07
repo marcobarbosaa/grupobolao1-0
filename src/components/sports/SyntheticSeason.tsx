@@ -2,7 +2,7 @@ import { CalendarDays, ChevronLeft, ChevronRight, Eye, EyeOff } from "lucide-rea
 import { useState } from "react";
 import { buildSyntheticRounds, filterSyntheticRoundGames } from "../../lib/liga-viva/presentation";
 import type { Reconstruction } from "../../lib/liga-viva/types";
-import { LeagueTeamBadge, teamNames } from "./SeasonExtras";
+import { LeagueTeamBadge, teamDisplayName } from "./SeasonExtras";
 import "./SyntheticSeason.css";
 
 const mobileTeamNames: Record<string, string> = {
@@ -54,6 +54,14 @@ const formatMonth = (date: Date) =>
     date,
   );
 
+// The short name follows the season's full name for renamed franchises.
+function mobileName(code: string, seasonId: string) {
+  const fullName = teamDisplayName(code, seasonId);
+  if (fullName === "Charlotte Hornets") return "Hornets";
+  if (fullName === "New Orleans Pelicans") return "Pelicans";
+  return mobileTeamNames[code];
+}
+
 export default function SyntheticSeason({
   reconstruction,
   round,
@@ -86,7 +94,7 @@ export default function SyntheticSeason({
   });
   const teamOptions = reconstruction.standings
     .map((team) => team.teamId)
-    .sort((first, second) => (teamNames[first] ?? first).localeCompare(teamNames[second] ?? second));
+    .sort((first, second) => (teamDisplayName(first, reconstruction.seasonId)).localeCompare(teamDisplayName(second, reconstruction.seasonId)));
   const activeRoundNumber =
     dayIndex === undefined
       ? Math.max(1, Math.min(rounds.length, Math.trunc(round) || 1))
@@ -206,7 +214,7 @@ export default function SyntheticSeason({
             <option value="all">Todas as equipes</option>
             {teamOptions.map((teamId) => (
               <option key={teamId} value={teamId}>
-                {teamNames[teamId] ?? teamId}
+                {teamDisplayName(teamId, reconstruction.seasonId)}
               </option>
             ))}
           </select>
@@ -242,7 +250,7 @@ export default function SyntheticSeason({
               <article
                 className="synthetic-game-card"
                 key={game.id}
-                aria-label={`${teamNames[game.homeTeam] ?? game.homeTeam} ${game.homeScore}, ${teamNames[game.awayTeam] ?? game.awayTeam} ${game.awayScore}; vencedor ${teamNames[game.winner] ?? game.winner}`}
+                aria-label={`${teamDisplayName(game.homeTeam, reconstruction.seasonId)} ${game.homeScore}, ${teamDisplayName(game.awayTeam, reconstruction.seasonId)} ${game.awayScore}; vencedor ${teamDisplayName(game.winner, reconstruction.seasonId)}`}
               >
                 <section className="synthetic-card-scores" aria-label="Game Scores">
                   <div className="synthetic-card-heading">
@@ -256,7 +264,7 @@ export default function SyntheticSeason({
                         seasonId={reconstruction.seasonId}
                         showPlayerMarks
                         showCode={false}
-                        mobileName={mobileTeamNames[game.awayTeam]}
+                        mobileName={mobileName(game.awayTeam, reconstruction.seasonId)}
                         venueLabel="Visitante"
                       />
                       <strong
@@ -289,7 +297,7 @@ export default function SyntheticSeason({
                         seasonId={reconstruction.seasonId}
                         showPlayerMarks
                         showCode={false}
-                        mobileName={mobileTeamNames[game.homeTeam]}
+                        mobileName={mobileName(game.homeTeam, reconstruction.seasonId)}
                         venueLabel="Mandante"
                       />
                     </div>

@@ -342,14 +342,11 @@ function Rounds({
 teamNames.OKC = "Oklahoma City Thunder";
 teamNames.BKN = "Brooklyn Nets";
 
-function teamDisplayName(code: string, seasonId: SeasonId) {
-  if ((seasonId === "season-010" || seasonId === "season-011") && code === "CHA")
-    return "Charlotte Hornets";
-  if (
-    (seasonId === "season-009" || seasonId === "season-010" || seasonId === "season-011") &&
-    code === "NO"
-  )
-    return "New Orleans Pelicans";
+export function teamDisplayName(code: string, seasonId: SeasonId) {
+  // Renames: Pelicans from season-009 (2013–14), Charlotte Hornets from season-010 (2014–15).
+  const edition = Number(seasonId.replace("season-", ""));
+  if (code === "CHA" && edition >= 10) return "Charlotte Hornets";
+  if (code === "NO" && edition >= 9) return "New Orleans Pelicans";
   return teamNames[code] ?? code;
 }
 
