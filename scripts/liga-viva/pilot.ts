@@ -54,7 +54,10 @@ export async function loadPilotSeason(seasonId = "season-002") {
   const rules = JSON.parse(rulesBytes.toString("utf8")) as SeasonRules;
   const season =
     usesExtrasSnapshot
-      ? archive.find((entry: { seasonId: string }) => entry.seasonId === seasonId)?.data
+      ? archive
+          .filter((entry: { seasonId: string }) => entry.seasonId === seasonId)
+          .sort((a: { revision: number }, b: { revision: number }) => b.revision - a.revision)[0]
+          ?.data
       : archive[seasonId];
   if (!season?.standings || (!usesExtrasSnapshot && season.seasonId !== seasonId))
     throw new Error(`${seasonId} observed standings are missing`);

@@ -53,5 +53,19 @@
     "createdAt": "2026-12-01T13:52:00Z",
     "approvedAt": "2026-12-01T13:52:00Z",
     "approvedBy": "Administrador — autorização de complementação na main"
+  },
+  {
+    "id": "batch-s13-standings-fix",
+    "sourceIds": [
+      "src-s13-complement-32",
+      "src-s13-complement-33",
+      "src-s13-complement-34",
+      "src-s13-complement-35",
+      "src-s13-complement-36"
+    ],
+    "status": "published",
+    "createdAt": "2026-12-07T12:00:00Z",
+    "approvedAt": "2026-12-07T12:00:00Z",
+    "approvedBy": "Administrador — correção da classificação solicitada em conversa"
   }
 ]

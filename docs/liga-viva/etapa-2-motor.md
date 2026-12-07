@@ -25,7 +25,7 @@ Cada partida gerada recebe `provenance: synthetic-constrained`; os placares gera
 - `src/data/liga-viva/rules/season-010.json` e `src/data/liga-viva/reconstructions/season-010-seed-pilot.json`: reconstrução sintética condicionada aos Extras auditados da temporada local 2014–15.
 - `src/data/liga-viva/rules/season-011.json` e `src/data/liga-viva/reconstructions/season-011-seed-pilot.json`: reconstrução sintética da temporada local 2015–16, com cobertura divisional parcial explicitada.
 - `src/data/liga-viva/rules/season-012.json` e `src/data/liga-viva/reconstructions/season-012-seed-pilot.json`: reconstrução sintética condicionada aos Extras auditados da temporada local 2016–17.
-- `src/data/liga-viva/rules/season-013.json` e `src/data/liga-viva/reconstructions/season-013-seed-pilot.json`: reconstrução sintética da temporada local 2017–18, com cobertura de conferência parcial. A coluna Conferência publicada soma 393–387 no Oeste e 392–388 no Leste (o calendário exige 390–390). `approximateConferenceRecords` preserva os dados e faz três equipes do Oeste e duas do Leste terem exatamente uma vitória de conferência a menos nas partidas sintéticas; a escolha das equipes é definida pela seed, não pela fonte.
+- `src/data/liga-viva/rules/season-013.json` e `src/data/liga-viva/reconstructions/season-013-seed-pilot.json`: reconstrução sintética da temporada local 2017–18, a partir da revisão 2 dos Extras (classificação corrigida contra as capturas).
 
 ## Algoritmo
 

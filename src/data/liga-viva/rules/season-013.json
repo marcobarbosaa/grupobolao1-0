@@ -1,22 +1,6 @@
 {
   "version": "season-013-synthetic-rules-1.0.0",
   "provenance": "synthetic-constrained",
-  "approximateConferenceRecords": [
-    {
-      "conference": "west",
-      "observedWins": 393,
-      "observedLosses": 387,
-      "expectedWins": 390,
-      "reason": "A coluna Conferência publicada soma 393-387 no Oeste em 780 jogos-equipe; resultados recíprocos exigem 390-390. Os registros originais são preservados; o menor número de equipes absorve uma vitória cada."
-    },
-    {
-      "conference": "east",
-      "observedWins": 392,
-      "observedLosses": 388,
-      "expectedWins": 390,
-      "reason": "A coluna Conferência publicada soma 392-388 no Leste em 780 jogos-equipe; resultados recíprocos exigem 390-390. Os registros originais são preservados; o menor número de equipes absorve uma vitória cada."
-    }
-  ],
   "calendar": {
     "startDate": "2017-10-01",
     "days": 170

@@ -209,8 +209,7 @@ export function validateSeasonTarget(target: SeasonTarget, rules: SeasonRules): 
     if (unconstrained) {
       const actualDivisionLosses = members.reduce(
         (sum, team) =>
-          sum +
-          (Number.isSafeInteger(team.divisionRecord?.losses) ? team.divisionRecord.losses : 0),
+          sum + (Number.isSafeInteger(team.divisionRecord?.losses) ? team.divisionRecord.losses : 0),
         0,
       );
       if (
@@ -224,9 +223,7 @@ export function validateSeasonTarget(target: SeasonTarget, rules: SeasonRules): 
         unconstrained.observedWins + unconstrained.observedLosses !==
           members.length * rules.schedule.divisionGamesPerTeam
       )
-        errors.push(
-          `${division.id}: unconstrained division metadata does not match observed records`,
-        );
+        errors.push(`${division.id}: unconstrained division metadata does not match observed records`);
     } else if (actualDivisionWins !== expectedDivisionWins)
       errors.push(
         `${division.id}: division wins total ${actualDivisionWins}, expected ${expectedDivisionWins} from reciprocal games`,
@@ -240,24 +237,7 @@ export function validateSeasonTarget(target: SeasonTarget, rules: SeasonRules): 
         sum + (Number.isSafeInteger(team.conferenceRecord?.wins) ? team.conferenceRecord.wins : 0),
       0,
     );
-    const approximate = rules.approximateConferenceRecords?.find(
-      (entry) => entry.conference === conference,
-    );
-    if (approximate) {
-      const actualConferenceLosses = members.reduce(
-        (sum, team) => sum + (team.conferenceRecord?.losses ?? 0),
-        0,
-      );
-      if (
-        !approximate.reason.trim() ||
-        approximate.expectedWins !== expectedConferenceWins ||
-        approximate.observedWins !== actualConferenceWins ||
-        approximate.observedLosses !== actualConferenceLosses
-      )
-        errors.push(
-          `${conference}: approximate conference metadata does not match observed records`,
-        );
-    } else if (actualConferenceWins !== expectedConferenceWins)
+    if (actualConferenceWins !== expectedConferenceWins)
       errors.push(
         `${conference}: conference wins total ${actualConferenceWins}, expected ${expectedConferenceWins} from reciprocal games`,
       );
@@ -604,15 +584,6 @@ export function validateReconstruction(
     const unconstrainedDivision = reconstruction.rules.unconstrainedDivisionRecords?.some(
       (entry) => entry.divisionId === divisions.get(team.teamId),
     );
-    const approximate = reconstruction.rules.approximateConferenceRecords?.find(
-      (entry) => entry.conference === team.conference,
-    );
-    // Accept the published value or exactly one win towards the reciprocal total.
-    const shift = approximate ? tally.conferenceWins - team.conferenceRecord.wins : 0;
-    const conferenceShift =
-      approximate && shift === Math.sign(approximate.expectedWins - approximate.observedWins)
-        ? shift
-        : 0;
     const expected: [string, number, number][] = [
       ["games", tally.games, team.wins + team.losses],
       ["wins", tally.wins, team.wins],
@@ -621,8 +592,8 @@ export function validateReconstruction(
       ["home losses", tally.homeLosses, team.home.losses],
       ["away wins", tally.awayWins, team.away.wins],
       ["away losses", tally.awayLosses, team.away.losses],
-      ["conference wins", tally.conferenceWins, team.conferenceRecord.wins + conferenceShift],
-      ["conference losses", tally.conferenceLosses, team.conferenceRecord.losses - conferenceShift],
+      ["conference wins", tally.conferenceWins, team.conferenceRecord.wins],
+      ["conference losses", tally.conferenceLosses, team.conferenceRecord.losses],
     ];
     if (!unconstrainedDivision) {
       expected.push(["division wins", tally.divisionWins, team.divisionRecord.wins]);
@@ -738,9 +709,7 @@ export function validateReconstruction(
         (error) => !/overall|wins|losses|games|percentage|classification|points|score/i.test(error),
       ),
       homeAway: errors.every((error) => !/home|away|mando/i.test(error)),
-      conference:
-        !reconstruction.rules.approximateConferenceRecords?.length &&
-        errors.every((error) => !/conference/i.test(error)),
+      conference: errors.every((error) => !/conference/i.test(error)),
       division:
         !reconstruction.rules.unconstrainedDivisionRecords?.length &&
         errors.every((error) => !/division/i.test(error)),

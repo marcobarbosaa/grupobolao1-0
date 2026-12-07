@@ -339,24 +339,10 @@ async function solveResults(
       return [resultExpression(team.teamId, game, variables[index])];
     });
     const conferenceConstant = conferenceGames.reduce((sum, item) => sum + item.constant, 0);
-    const conferenceVars = conferenceGames.map(({ name, coef }) => ({ name, coef }));
-    const approximate = rules.approximateConferenceRecords?.find(
-      (entry) => entry.conference === team.conference,
-    );
-    if (approximate) {
-      // One-sided 0/1 slack: the conference total then fixes how many teams deviate.
-      const slack = `conference_slack_${team.teamId}`;
-      binaries.push(slack);
-      objective.push({ name: slack, coef: random() });
-      conferenceVars.push({
-        name: slack,
-        coef: approximate.expectedWins < approximate.observedWins ? 1 : -1,
-      });
-    }
     subjectTo.push(
       fixedConstraint(
         `conference_wins_${team.teamId}`,
-        conferenceVars,
+        conferenceGames.map(({ name, coef }) => ({ name, coef })),
         team.conferenceRecord.wins - conferenceConstant,
         glpk,
       ),

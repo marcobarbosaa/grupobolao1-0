@@ -33,14 +33,6 @@ export type SeasonRules = {
     normalizedValue: string;
     reason: string;
   }[];
-  // Published conference records that cannot close: the fewest teams (one win each) absorb the gap.
-  approximateConferenceRecords?: {
-    conference: string;
-    observedWins: number;
-    observedLosses: number;
-    expectedWins: number;
-    reason: string;
-  }[];
   unconstrainedDivisionRecords?: {
     divisionId: string;
     observedWins: number;

@@ -231,14 +231,6 @@ export default function SyntheticSeason({
         </p>
       )}
 
-      {reconstruction.seasonId === "season-013" && (
-        <p className="synthetic-season-note">
-          Os registros de conferência publicados somam 393–387 no Oeste e 392–388 no Leste, mas o
-          calendário exige 390–390. Os dados originais foram preservados; nas partidas sintéticas,
-          três equipes do Oeste e duas do Leste têm uma vitória de conferência a menos.
-        </p>
-      )}
-
       {visibleGames.length ? (
         <div
           className="synthetic-game-list"
