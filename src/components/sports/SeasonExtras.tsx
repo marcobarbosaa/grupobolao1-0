@@ -1,6 +1,6 @@
 import { publishedCatalog } from "../../lib/published-catalog";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { lazy, Suspense, useState } from "react";
+import { lazy, startTransition, Suspense, use, useState, type ComponentProps } from "react";
 import { Link } from "@tanstack/react-router";
 import { newRoster } from "../../lib/new-roster";
 import history001 from "../../data/statistics/season-001/teamHistory.json";
@@ -26,27 +26,6 @@ import history020 from "../../data/statistics/season-020/teamHistory.json";
 import history021 from "../../data/statistics/season-021/teamHistory.json";
 import history022 from "../../data/statistics/season-022/teamHistory.json";
 import archive from "../../data/statistics/season-extras.json";
-import reconstructionData002 from "../../data/liga-viva/reconstructions/season-002-seed-pilot.json";
-import reconstructionData003 from "../../data/liga-viva/reconstructions/season-003-seed-pilot.json";
-import reconstructionData004 from "../../data/liga-viva/reconstructions/season-004-seed-pilot.json";
-import reconstructionData005 from "../../data/liga-viva/reconstructions/season-005-seed-pilot.json";
-import reconstructionData006 from "../../data/liga-viva/reconstructions/season-006-seed-pilot.json";
-import reconstructionData007 from "../../data/liga-viva/reconstructions/season-007-seed-pilot.json";
-import reconstructionData008 from "../../data/liga-viva/reconstructions/season-008-seed-pilot.json";
-import reconstructionData009 from "../../data/liga-viva/reconstructions/season-009-seed-pilot.json";
-import reconstructionData010 from "../../data/liga-viva/reconstructions/season-010-seed-pilot.json";
-import reconstructionData011 from "../../data/liga-viva/reconstructions/season-011-seed-pilot.json";
-import reconstructionData012 from "../../data/liga-viva/reconstructions/season-012-seed-pilot.json";
-import reconstructionData013 from "../../data/liga-viva/reconstructions/season-013-seed-pilot.json";
-import reconstructionData014 from "../../data/liga-viva/reconstructions/season-014-seed-pilot.json";
-import reconstructionData015 from "../../data/liga-viva/reconstructions/season-015-seed-pilot.json";
-import reconstructionData016 from "../../data/liga-viva/reconstructions/season-016-seed-pilot.json";
-import reconstructionData017 from "../../data/liga-viva/reconstructions/season-017-seed-pilot.json";
-import reconstructionData018 from "../../data/liga-viva/reconstructions/season-018-seed-pilot.json";
-import reconstructionData019 from "../../data/liga-viva/reconstructions/season-019-seed-pilot.json";
-import reconstructionData020 from "../../data/liga-viva/reconstructions/season-020-seed-pilot.json";
-import reconstructionData021 from "../../data/liga-viva/reconstructions/season-021-seed-pilot.json";
-import reconstructionData022 from "../../data/liga-viva/reconstructions/season-022-seed-pilot.json";
 import historicalLogoData from "../../data/statistics/historical-logos.json";
 import details2006 from "../../data/statistics/season-002/standings-details.json";
 import details2007 from "../../data/statistics/season-003/standings-details.json";
@@ -112,29 +91,24 @@ type SeasonRecord = {
 type LogoDefinition = { year: number; slug: string };
 
 const seasons: Record<SeasonId, SeasonRecord> = { ...archive };
-const reconstructions: Record<string, Reconstruction> = {
-  "season-002": reconstructionData002 as unknown as Reconstruction,
-  "season-003": reconstructionData003 as unknown as Reconstruction,
-  "season-004": reconstructionData004 as unknown as Reconstruction,
-  "season-005": reconstructionData005 as unknown as Reconstruction,
-  "season-006": reconstructionData006 as unknown as Reconstruction,
-  "season-007": reconstructionData007 as unknown as Reconstruction,
-  "season-008": reconstructionData008 as unknown as Reconstruction,
-  "season-009": reconstructionData009 as unknown as Reconstruction,
-  "season-010": reconstructionData010 as unknown as Reconstruction,
-  "season-011": reconstructionData011 as unknown as Reconstruction,
-  "season-012": reconstructionData012 as unknown as Reconstruction,
-  "season-013": reconstructionData013 as unknown as Reconstruction,
-  "season-014": reconstructionData014 as unknown as Reconstruction,
-  "season-015": reconstructionData015 as unknown as Reconstruction,
-  "season-016": reconstructionData016 as unknown as Reconstruction,
-  "season-017": reconstructionData017 as unknown as Reconstruction,
-  "season-018": reconstructionData018 as unknown as Reconstruction,
-  "season-019": reconstructionData019 as unknown as Reconstruction,
-  "season-020": reconstructionData020 as unknown as Reconstruction,
-  "season-021": reconstructionData021 as unknown as Reconstruction,
-  "season-022": reconstructionData022 as unknown as Reconstruction,
-};
+// One chunk per season: a reconstruction is only downloaded when its rounds are opened.
+const reconstructionLoaders = import.meta.glob<Reconstruction>(
+  "../../data/liga-viva/reconstructions/season-*-seed-pilot.json",
+  { import: "default" },
+);
+const reconstructionPath = (seasonId: string) =>
+  `../../data/liga-viva/reconstructions/${seasonId}-seed-pilot.json`;
+const hasSeasonReconstruction = (seasonId: string) =>
+  reconstructionPath(seasonId) in reconstructionLoaders;
+const reconstructionCache = new Map<string, Promise<Reconstruction>>();
+function loadReconstruction(seasonId: string) {
+  let pending = reconstructionCache.get(seasonId);
+  if (!pending) {
+    pending = reconstructionLoaders[reconstructionPath(seasonId)]();
+    reconstructionCache.set(seasonId, pending);
+  }
+  return pending;
+}
 
 // Historical affiliation is season-scoped; never infer it from a player's current uniform.
 const histories: Record<string, { playerId: string; teamId: string }[]> = {
@@ -358,6 +332,13 @@ export function LeagueTeamBadge({
 
 const SyntheticSeason = lazy(() => import("./SyntheticSeason"));
 
+function Rounds({
+  seasonId,
+  ...props
+}: Omit<ComponentProps<typeof SyntheticSeason>, "reconstruction"> & { seasonId: string }) {
+  return <SyntheticSeason reconstruction={use(loadReconstruction(seasonId))} {...props} />;
+}
+
 teamNames.OKC = "Oklahoma City Thunder";
 teamNames.BKN = "Brooklyn Nets";
 
@@ -459,17 +440,17 @@ function Standings({
   onRoundChange: (round: number) => void;
 }) {
   const [trackingMode, setTrackingMode] = useState<"final" | "round">("final");
-  const reconstruction = reconstructions[seasonId];
-  const reconstructionRounds = reconstruction ? buildSyntheticRounds(reconstruction) : [];
-  const canTrackRounds = reconstruction !== undefined;
+  const canTrackRounds = hasSeasonReconstruction(seasonId);
   const isRoundMode = trackingMode === "round" && canTrackRounds;
+  const reconstruction = isRoundMode ? use(loadReconstruction(seasonId)) : undefined;
+  const reconstructionRounds = reconstruction ? buildSyntheticRounds(reconstruction) : [];
   const activeRound = Math.max(1, Math.min(reconstructionRounds.length || 1, round));
-  const progress = canTrackRounds
+  const progress = reconstruction
     ? calculateStandingsThroughRound(
-        reconstruction!.standings,
+        reconstruction.standings,
         reconstructionRounds,
         activeRound,
-        reconstruction!.rules.divisions,
+        reconstruction.rules.divisions,
       )
     : [];
   const clinchedTeams = new Set<string>();
@@ -547,7 +528,7 @@ function Standings({
               <button
                 type="button"
                 aria-pressed={trackingMode === "round"}
-                onClick={() => setTrackingMode("round")}
+                onClick={() => startTransition(() => setTrackingMode("round"))}
               >
                 Por rodada
               </button>
@@ -884,7 +865,7 @@ export function SeasonExtras({
   const hasStandings = season.standings !== undefined;
   const hasPlayoffs = (season.playoffs?.matches?.length ?? 0) > 0;
   const hasCollectiveData = hasStandings || hasPlayoffs;
-  const hasReconstruction = reconstructions[seasonId] !== undefined;
+  const hasReconstruction = hasSeasonReconstruction(seasonId);
   const activeView: View =
     view === "rounds" && !hasReconstruction
       ? hasStandings
@@ -941,8 +922,8 @@ export function SeasonExtras({
         <Suspense
           fallback={<p className="seasonextras-note">Carregando reconstrução sintética…</p>}
         >
-          <SyntheticSeason
-            reconstruction={reconstructions[seasonId]!}
+          <Rounds
+            seasonId={seasonId}
             round={round}
             dayIndex={dayIndex}
             team={team}
@@ -959,14 +940,16 @@ export function SeasonExtras({
           </p>
         </section>
       ) : activeView === "standings" ? (
-        <Standings
-          seasonId={seasonId}
-          season={season}
-          conference={conference}
-          onConferenceChange={onConferenceChange}
-          round={round}
-          onRoundChange={onRoundChange}
-        />
+        <Suspense fallback={<p className="seasonextras-note">Carregando classificação…</p>}>
+          <Standings
+            seasonId={seasonId}
+            season={season}
+            conference={conference}
+            onConferenceChange={onConferenceChange}
+            round={round}
+            onRoundChange={onRoundChange}
+          />
+        </Suspense>
       ) : (
         <Playoffs seasonId={seasonId} season={season} />
       )}
