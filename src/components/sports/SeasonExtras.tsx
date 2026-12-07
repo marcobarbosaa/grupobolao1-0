@@ -361,11 +361,14 @@ const rounds: { id: RoundId; label: string }[] = [
 ];
 
 function historicalLogoSrc(code: string, seasonId: SeasonId): string | undefined {
+  // Pelicans seasons must not inherit the Hornets emblem from the 2015-era reference set.
   const logo =
-    logos2015[code] ??
-    publishedCatalog.extras[seasonId]?.logos?.[code] ??
-    logoOverrides[seasonId]?.[code] ??
-    baseLogos[code];
+    code === "NO" && Number(seasonId.replace("season-", "")) >= 9
+      ? { year: 2013, slug: "new-orleans-pelicans" }
+      : (logos2015[code] ??
+        publishedCatalog.extras[seasonId]?.logos?.[code] ??
+        logoOverrides[seasonId]?.[code] ??
+        baseLogos[code]);
   if (!logo) return undefined;
   // logoCDN's actual image host/path (the old i.logocdn.com/nba path fails).
   // The year is when the emblem version started, not the season on screen.
