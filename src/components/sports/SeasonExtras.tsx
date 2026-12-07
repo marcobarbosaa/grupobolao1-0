@@ -39,6 +39,7 @@ import {
   calculateStandingsThroughRound,
 } from "../../lib/liga-viva/presentation";
 import type { Reconstruction } from "../../lib/liga-viva/types";
+import { historicalTeamCodes } from "../../lib/historical-team-codes";
 import "./SeasonExtras.css";
 
 type SeasonId = string;
@@ -134,27 +135,6 @@ const histories: Record<string, { playerId: string; teamId: string }[]> = {
   "season-020": history020,
   "season-021": history021,
   "season-022": history022,
-};
-const historicalTeamCodes: Record<string, string> = {
-  "new-orleans-hornets": "NO",
-  "sacramento-kings": "SAC",
-  "atlanta-hawks": "ATL",
-  "denver-nuggets": "DEN",
-  "indiana-pacers": "IND",
-  "phoenix-suns": "PHX",
-  "detroit-pistons": "DET",
-  "dallas-mavericks": "DAL",
-  "toronto-raptors": "TOR",
-  "new-york-knicks": "NY",
-  "san-antonio-spurs": "SA",
-  "minnesota-timberwolves": "MIN",
-  "philadelphia-76ers": "PHI",
-  "houston-rockets": "HOU",
-  "chicago-bulls": "CHI",
-  "orlando-magic": "ORL",
-  "milwaukee-bucks": "MIL",
-  "brooklyn-nets": "BKN",
-  "new-orleans-pelicans": "NO",
 };
 function bolaoPlayers(seasonId: SeasonId, teamCode: string) {
   return (histories[seasonId] ?? [])
